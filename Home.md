@@ -1,1 +1,3 @@
-Welcome to the my-dev-setup wiki!
+# My Dev Setup Wiki
+
+* [Setup for Sublime](https://github.com/tommmyy/my-dev-setup/wiki/Setup-for-Sublime)
