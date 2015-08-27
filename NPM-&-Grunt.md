@@ -4,3 +4,34 @@
 
 * [time-grunt](https://github.com/sindresorhus/time-grunt) for visualization of time execution of the grunt tasks in project
 * [load-grunt-tasks](https://github.com/sindresorhus/load-grunt-tasks) for loading all grunt tasks from Package.json at once
+
+## Markdown multitask
+
+```javascript
+	grunt.registerMultiTask('md', 'Convert markdown files to html', function() {
+		var process = this.data.process;
+		this.files.forEach(function(file) {
+			grunt.file.mkdir(file.dest);
+
+			file.src.filter(function(filepath) {
+				grunt.log.writeln('file: ' + filepath);
+				// Remove nonexistent files
+				if (!grunt.file.exists(filepath)) {
+					grunt.log.warn('Source file "' + filepath + '" not found.');
+					return false;
+				} else {
+					return true;
+				}
+			}).forEach(function(filepath) {
+				var content = grunt.file.read(filepath);
+				var htmlContent = md.toHTML(content);
+				if (process) {
+					htmlContent = process(filepath, htmlContent);
+				}
+				var basenameWithoutExt = path.basename(filepath, path.extname(filepath));
+				grunt.file.write(path.join(file.dest, basenameWithoutExt) + '.html', htmlContent);
+			});
+
+		});
+	});
+```
