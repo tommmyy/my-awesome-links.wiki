@@ -47,3 +47,7 @@ grunt.registerMultiTask('md', 'Convert markdown files to html', function() {
 	});
 });
 ```
+
+# Node
+
+* https://github.com/tjunnone/npm-check-updates - for updating package.json
