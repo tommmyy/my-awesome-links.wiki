@@ -2,7 +2,7 @@
 * [Awesome React] (https://github.com/enaqx/awesome-react) 
 
 # React Component Libraries
-* [Belle] (https://github.com/nikgraf/belle 
+* [Belle] (https://github.com/nikgraf/belle)
 * [Material UI] (https://github.com/callemall/material-ui) 
 * [Elemental UI] (https://github.com/elementalui/elemental) 
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
