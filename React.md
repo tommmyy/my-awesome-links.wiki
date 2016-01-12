@@ -1,6 +1,6 @@
 # Misc
 * [Awesome React] (https://github.com/enaqx/awesome-react) - Links collection
-* [React-conf 2015, Ryan Florence] - (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
+* [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
