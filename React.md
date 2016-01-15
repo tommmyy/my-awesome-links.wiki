@@ -11,3 +11,4 @@
 # Testing
 * [Testing Drag & Drop Components in React.js](https://reactjsnews.com/testing-drag-and-drop-components-in-react-js/) - TDD
 * [Approaching to Testing React Components](http://reactkungfu.com/2015/07/approaches-to-testing-react-components-an-overview/) - Testing structure and behaviour
+* [Unit testing React components without a DOM](http://simonsmith.io/unit-testing-react-components-without-a-dom/) - With skin-deep
