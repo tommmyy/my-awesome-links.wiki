@@ -8,6 +8,9 @@
 * [Elemental UI] (https://github.com/elementalui/elemental) 
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
 
+# Favourite Components
+* [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
+
 # Testing
 * [List of links about testing React Components with TDD] (https://github.com/Cmdv/Essential-TDD-BDD-React-list)
 * [Testing Drag & Drop Components in React.js](https://reactjsnews.com/testing-drag-and-drop-components-in-react-js/) - TDD
