@@ -7,6 +7,7 @@
 * [Material UI] (https://github.com/callemall/material-ui) 
 * [Elemental UI] (https://github.com/elementalui/elemental) 
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
+* [Toolbox] (http://react-toolbox.com/)
 
 # Favourite Components
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
