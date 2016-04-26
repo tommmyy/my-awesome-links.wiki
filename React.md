@@ -1,6 +1,8 @@
 # Misc
 * [Awesome React] (https://github.com/enaqx/awesome-react) - Links collection
 * [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
+* [Keo] (https://github.com/Wildhoney/Keo) - Functional React
+* [JS.coach] (https://js.coach/react) - React Catalog
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
