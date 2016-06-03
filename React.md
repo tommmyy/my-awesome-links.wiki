@@ -3,6 +3,9 @@
 * [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
 * [Keo] (https://github.com/Wildhoney/Keo) - Functional React
 * [JS.coach] (https://js.coach/react) - React Catalog
+* [JSON Graph] (http://netflix.github.io/falcor/documentation/jsongraph.html)
+* [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
+* [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
