@@ -7,6 +7,7 @@
 * [JSON Graph] (http://netflix.github.io/falcor/documentation/jsongraph.html)
 * [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
 * [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
+* [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
