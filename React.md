@@ -8,6 +8,7 @@
 * [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
 * [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
 * [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
+* [Redux Scuttlebutt](https://medium.com/@grrowl/redux-scuttlebutt-eventually-consistent-shared-state-among-peers-191d48102079#.6ugx9plel)
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
