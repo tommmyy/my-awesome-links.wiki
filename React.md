@@ -17,6 +17,9 @@
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
 * [Toolbox] (http://react-toolbox.com/)
 
+# Courses & Tutorials
+* [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
+
 # Favourite Components
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 
