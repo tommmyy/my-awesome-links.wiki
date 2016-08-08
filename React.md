@@ -17,9 +17,10 @@
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
 * [Toolbox] (http://react-toolbox.com/)
 
-# Courses & Tutorials
+# Redux
 * [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux) - Video
 * [Getting Started with Redux](https://github.com/tayiorbeii/egghead.io_redux_course_notes) - Notes
+* [Introuduction to Async Actions in Redux](http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559)
 
 # Favourite Components
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
