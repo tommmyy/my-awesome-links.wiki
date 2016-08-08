@@ -18,7 +18,8 @@
 * [Toolbox] (http://react-toolbox.com/)
 
 # Courses & Tutorials
-* [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
+* [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux) - Video
+* [Getting Started with Redux](https://github.com/tayiorbeii/egghead.io_redux_course_notes) - Notes
 
 # Favourite Components
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
