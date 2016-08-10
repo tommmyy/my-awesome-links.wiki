@@ -1,13 +1,7 @@
-# Misc
-* [Awesome React] (https://github.com/enaqx/awesome-react) - Links collection
-* [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
-* [Keo] (https://github.com/Wildhoney/Keo) - Functional React
-* [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
-* [JS.coach] (https://js.coach/react) - React Catalog
-* [JSON Graph] (http://netflix.github.io/falcor/documentation/jsongraph.html)
-* [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
-* [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
-* [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
+# References
+* [Awesome React] (https://github.com/enaqx/awesome-react)
+* [React/Redux Links](https://github.com/markerikson/react-redux-links)
+* [React Howto](https://github.com/petehunt/react-howto) - From Pete Hunt
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
@@ -37,3 +31,13 @@
 # Multistep form
 * [React Multistep](https://github.com/Srdjan/react-multistep)
 * [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
+
+# Misc
+* [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
+* [Keo] (https://github.com/Wildhoney/Keo) - Functional React
+* [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
+* [JS.coach] (https://js.coach/react) - React Catalog
+* [JSON Graph] (http://netflix.github.io/falcor/documentation/jsongraph.html)
+* [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
+* [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
+* [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
