@@ -22,6 +22,12 @@
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 
 # Testing
+
+## Testing Libraries
+* [Skin Deep](https://github.com/glenjamin/skin-deep/)
+* [Enzyme](https://github.com/airbnb/enzyme) - Also using shallow render; more popular; but maybe [is not ideal](https://github.com/glenjamin/skin-deep/issues/54#issuecomment-211540037)
+
+## Articles
 * [List of links about testing React Components with TDD] (https://github.com/Cmdv/Essential-TDD-BDD-React-list)
 * [Testing Drag & Drop Components in React.js](https://reactjsnews.com/testing-drag-and-drop-components-in-react-js/) - TDD
 * [Approaching to Testing React Components](http://reactkungfu.com/2015/07/approaches-to-testing-react-components-an-overview/) - Testing structure and behaviour
