@@ -12,8 +12,7 @@
 
 # Redux
 * Getting Started with Redux - [Video](https://egghead.io/courses/getting-started-with-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_redux_course_notes)
-* Building React Applications with Idiomatic Redux
-  - [Video](https://egghead.io/courses/building-react-applications-with-idiomatic-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_idiomatic_redux_course_notes)
+* Building React Applications with Idiomatic Redux - [Video](https://egghead.io/courses/building-react-applications-with-idiomatic-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_idiomatic_redux_course_notes)
 * [Introduction to Async Actions in Redux](http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559)
 * [Egghead Redux Cheetsheet](https://d3cxrxf04bhbwz.cloudfront.net/cheat-sheets/egghead-redux-cheat-sheet-3-2-1.pdf?Expires=1470845106&Signature=i6TilQbZgMtPHB1meEI4TF4HLnOUCx5dV2r5ZwrDgmOlmGveKH~KHXwWN0klgq0n8D9fBh5v6ekps-AyLr3XQ90~kOVtO410-i4f~NNHRJ~m~CQ1noE-eQcjs32FWuHz5UFVYO-wdSi-g24iPLFW5-cFDvrpVSgbxPGO7~8RGPKOw4x6P-DVWFNKDn-p5Flebd95rEup2ptaSpKkNh1xU7KZczWqgFXIKKktny7brnXV-kvsJoz6~J2~gAxjdtHbLMGkY6ES-CdAam5AgFHnH3dOh1hw7J173NYSWYxyd5gxuTDjbRjnW5oeL6Vl0gwZqRh5ntwx1edUqIgvOBjWyQ__&Key-Pair-Id=APKAIEGNPCBY26T6OCUQ)
 * [Redux Scuttlebutt](https://medium.com/@grrowl/redux-scuttlebutt-eventually-consistent-shared-state-among-peers-191d48102079#.6ugx9plel)
