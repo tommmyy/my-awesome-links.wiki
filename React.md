@@ -2,6 +2,7 @@
 * [Awesome React] (https://github.com/enaqx/awesome-react)
 * [React/Redux Links](https://github.com/markerikson/react-redux-links)
 * [React Howto](https://github.com/petehunt/react-howto) - From Pete Hunt
+* [Egghead's React and Redux Cheetsheets](https://egghead.io/react-redux-cheatsheets)
 
 # React Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
