@@ -1,4 +1,4 @@
-# Tuts
+# Tutorials
 ## Go Functional
 * [Practical Intro to Monads in JS](https://tech.evojam.com/2016/02/22/practical-intro-to-monads-in-javascript/) - See author profile for another parts
 
@@ -9,12 +9,8 @@
 ## Other
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
 
-# Testing
-* [AVA](https://github.com/avajs/ava) - quick but own syntax
-
-
-# Useful Vanilla Libraries
-## Frameworks
+# Libraries
+## App Frameworks/Libraries
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on tom of Ramda
 * [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
 
@@ -26,6 +22,9 @@
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
 * [co](https://www.npmjs.com/package/co)
+
+## Testing
+* [AVA](https://github.com/avajs/ava) - quick but own syntax
 
 ## Other
 * [JS Finite State Machine] (https://github.com/jakesgordon/javascript-state-machine)
