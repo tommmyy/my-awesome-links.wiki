@@ -14,6 +14,7 @@
 # Useful Vanilla Libraries
 ## Frameworks
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on tom of Ramda
+* [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
 
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
