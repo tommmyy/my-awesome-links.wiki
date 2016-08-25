@@ -10,8 +10,8 @@
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
 
 # Libraries
-## App Frameworks/Libraries
-* [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on tom of Ramda
+## Application Frameworks/Libraries
+* [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
 * [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
 
 ## Go Functional 
@@ -24,7 +24,7 @@
 * [co](https://www.npmjs.com/package/co)
 
 ## Testing
-* [AVA](https://github.com/avajs/ava) - quick but own syntax
+* [AVA](https://github.com/avajs/ava) - Quick - proprietary syntax
 
 ## Other
 * [JS Finite State Machine] (https://github.com/jakesgordon/javascript-state-machine)
