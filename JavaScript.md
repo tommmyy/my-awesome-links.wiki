@@ -12,6 +12,8 @@
 * [Lodash] (https://lodash.com/) - Main fork of Underscore
 
 # Useful Vanilla Libraries
+## Frameworks
+* [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on tom of Ramda
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
 * [co](https://www.npmjs.com/package/co)
