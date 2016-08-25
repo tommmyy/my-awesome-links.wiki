@@ -12,4 +12,9 @@
 * [Lodash] (https://lodash.com/) - Main fork of Underscore
 
 # Useful Vanilla Libraries
+## Async/Generators
+* [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
+* [co](https://www.npmjs.com/package/co)
+
+## Other
 * [JS Finite State Machine] (https://github.com/jakesgordon/javascript-state-machine)
