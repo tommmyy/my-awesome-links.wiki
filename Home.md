@@ -1,5 +1,3 @@
-# Collections
-
 Useful links to plugins, tutorials etc.
 
 * [Setup for Sublime](https://github.com/tommmyy/my-dev-setup/wiki/Setup-for-Sublime)
