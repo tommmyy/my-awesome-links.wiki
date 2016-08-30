@@ -52,3 +52,4 @@ grunt.registerMultiTask('md', 'Convert markdown files to html', function() {
 
 * [NPM Check Updates](https://github.com/tjunnone/npm-check-updates) - for updating package.json
 * [NVM Windows](https://github.com/coreybutler/nvm-windows) - great tool to managing different versions of Node.js on your computer
+* [Linklocal](https://www.npmjs.com/package/linklocal) - for symlink of NPM dependency for local develepment
