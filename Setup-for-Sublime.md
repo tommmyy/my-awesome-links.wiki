@@ -19,6 +19,7 @@ Favorite packages, shortcuts and more in Sublime Text 3 editor.
 - Sublime Linter
   * needs jshint
 - EditorConfig
+- [TernJS](https://github.com/ternjs/tern_for_sublime)
 
 ## Excluding Files from Project
 
