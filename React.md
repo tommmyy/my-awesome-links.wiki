@@ -20,6 +20,7 @@
 * [Redux Scuttlebutt](https://medium.com/@grrowl/redux-scuttlebutt-eventually-consistent-shared-state-among-peers-191d48102079#.6ugx9plel)
 * [Things I wish I knew about Redux](https://medium.com/horrible-hacks/things-i-wish-i-knew-about-redux-9924abf2f9e0#.o7817br21)
 * [10 Tips for Better Redux Architecture](https://medium.com/javascript-scene/10-tips-for-better-redux-architecture-69250425af44#.f2kmd2c1x)
+* [Tips to handle Authentication in Redux](https://medium.com/@MattiaManzati/tips-to-handle-authentication-in-redux-4d596e11bb21#.2h424sbws)
 
 # Favourite Components
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
