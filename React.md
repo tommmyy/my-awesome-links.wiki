@@ -52,3 +52,4 @@
 * [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
 * [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
 * [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
+* [React Hot Loader Boilerplate](https://github.com/leshow/react-hot-loader-boilerplate/) - Using 3.0.0-beta
