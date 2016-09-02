@@ -11,6 +11,9 @@
 ## Other
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
 
+## Async/Generators
+* [CO Demo](https://github.com/fedor/co_demo/) - Good comparation of async handling with generators. async/await is missing
+
 # Libraries
 ## Application Frameworks/Libraries
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
