@@ -2,10 +2,11 @@
 * [Elm](http://elm-lang.org/)
 * [Elixir](http://elixir-lang.org/) \ [Erlang](https://www.erlang.org/)
 
-** Can be Compile to JavaScript
+## Can be Compile to JavaScript
 * [Elm](http://elm-lang.org/)
 * [PureScript](http://www.purescript.org/)
-* [Haste](http://haste-lang.org/) - Haskell compiled to JS
+* [Haste](http://haste-lang.org/) - Quick Haskell compiler
+* [Idris](http://www.idris-lang.org/) - Haskell-like language with Dependent Types
 
 
 # Misc
