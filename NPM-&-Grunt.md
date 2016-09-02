@@ -53,3 +53,4 @@ grunt.registerMultiTask('md', 'Convert markdown files to html', function() {
 * [NPM Check Updates](https://github.com/tjunnone/npm-check-updates) - for updating package.json
 * [NVM Windows](https://github.com/coreybutler/nvm-windows) - great tool to managing different versions of Node.js on your computer
 * [Linklocal](https://www.npmjs.com/package/linklocal) - for symlink of NPM dependency for local development
+* [Tips for Local Developing of React Modules with Babel and Webpack](https://medium.com/@bmihelac/tips-for-local-developing-of-react-modules-with-babel-and-webpack-51f9c2f0477#.yovqcr68m)
