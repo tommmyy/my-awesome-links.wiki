@@ -3,6 +3,7 @@
 * [Practical Intro to Monads in JS](https://tech.evojam.com/2016/02/22/practical-intro-to-monads-in-javascript/) - See author profile for another parts
 * [Haskell in ES6](http://casualjavascript.com/?1)
 * [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide)
+* [Thinking in Ramda](http://randycoulman.com/blog/categories/thinking-in-ramda/)
 
 ## Learning JS
 * [You Don't Know JS] (https://github.com/getify/You-Dont-Know-JS) - Free e-book series
