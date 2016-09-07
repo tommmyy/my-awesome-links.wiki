@@ -18,7 +18,12 @@
 # Libraries
 ## Application Frameworks/Libraries
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
-* [Deku] (https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
+* [Deku](https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
+* [Riot](https://github.com/riot/riot)
+
+## Component Libraries
+* [Riot MUI](http://kysonic.github.io/riot-mui/)
+* [React Component Libraries](https://github.com/tommmyy/my-dev-setup/wiki/React#react-component-libraries)
 
 ## Go Functional 
 * [Fantasy Land Specification] (https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
