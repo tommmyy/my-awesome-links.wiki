@@ -36,8 +36,8 @@
 ### Testování komponent
 * Základ testování: Požadavky na komponenty, detailní návrh, kód
 * Objekty test.: Komponenty, programy, konverze dat, DB moduly
-* Typicky se realzuje přístupem k tesvanému k=du s pomocí unit test. framewirku
-* Chyby opravovny hned ber formální řízení
+* Typicky se realizuje přístupem k testovanému kódu s pomocí unit test. frameworku
+* Chyby opravovaný hned ber formální řízení
 
 ### Integrační testování
 
@@ -58,10 +58,16 @@
 * Drahé
 * Pomalé
 * Neefektivní
-* Náchylné k chybě lidského faktoru - člověk je tovor líný, monotoní práce je ubíjející (ne pro stroj)
+* Náchylné k chybě lidského faktoru - člověk je tvor líný, monotóní práce je ubíjející (ne pro stroj)
 
 ### Dopady
 * Delší Release cyklus
 * Chyby se odhalí na konci vývojového cyklu
 * Problém - máme chyby v RC!
 
+## Automatické testy
+* Rychlejší release cyklus
+* Test coverage
+* Známe slabá místa
+* Umožňují lépe pochopit fungování kódu
+* Ukazují špatný/dobrý design
