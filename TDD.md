@@ -53,3 +53,15 @@
 * Požadavky, reporty a analýzy rizik
 * Procesy, provozní a údržbové procesy uživ. postupy
 * Často realizované zákazníkem
+
+## `sys.out.println, debugger`
+* Drahé
+* Pomalé
+* Neefektivní
+* Náchylné k chybě lidského faktoru - člověk je tovor líný, monotoní práce je ubíjející (ne pro stroj)
+
+### Dopady
+* Delší Release cyklus
+* Chyby se odhalí na konci vývojového cyklu
+* Problém - máme chyby v RC!
+
