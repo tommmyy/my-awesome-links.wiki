@@ -156,7 +156,7 @@ assertThat(myList, hasItem("3"));
 @Ignore
 ```
 
-### (TestSuite)[http://junit.sourceforge.net/junit3.8.1/javadoc/junit/framework/TestSuite.html]
+### [TestSuite](http://junit.sourceforge.net/junit3.8.1/javadoc/junit/framework/TestSuite.html)
 * shlukování testů
 
 ```java
