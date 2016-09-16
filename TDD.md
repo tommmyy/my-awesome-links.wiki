@@ -246,6 +246,7 @@ public class Fibonacci {
 ## [Mockito](http://mockito.org/)
 * Velmi pohodlné mockování
 * Jednoduchost na použití
+* [BDDMockito - BDD version](http://site.mockito.org/mockito/docs/current/org/mockito/BDDMockito.html)
 
 ```java
 import static org.mockito.Mockito.*;
@@ -277,5 +278,5 @@ System.out.println(mockedList.get(999));
 ```
 # Reference
 [jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
-
 [PowerMock](https://github.com/jayway/powermock)
+[Does TDD make sense in a Functional language?](https://www.quora.com/Does-TDD-make-sense-in-a-functional-language)
