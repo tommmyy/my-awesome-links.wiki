@@ -71,3 +71,9 @@
 * Známe slabá místa
 * Umožňují lépe pochopit fungování kódu
 * Ukazují špatný/dobrý design
+
+```java
+// Lukáš Duspiva - ukázka
+List<String> list = new ArrayList<>();
+list.stream().filter(s -> s.length() == 0).forEach((s) -> System.out.println(s) );
+```
