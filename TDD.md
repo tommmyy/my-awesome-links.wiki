@@ -132,10 +132,14 @@ class MathSpec extends Specification {
 * udával trend testování
 * nepsaný standard
 
-`@BeforeClass`
-`@Before`
-`@Test`
-`@After`
-`@AfterClass`
+```
+@BeforeClass
+@Before
+@Test
+@After
+@AfterClass
+```
 
 * [SpringJUnit4ClassRunner](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/test/context/junit4/SpringJUnit4ClassRunner.html)
+* Při sdílení Spring kontextu **vždy** používat `@BeforeClass` a `@AfterClass` a uklízet po sobě
+
