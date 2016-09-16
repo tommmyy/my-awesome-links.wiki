@@ -8,3 +8,11 @@
 * Integrační
 * Systémové
 * Akceptační
+
+## Proč psát testy
+* Hledání chyb
+* Ověření scénářů
+* Funguje / nefunguje
+* Zvýšení kvality
+* Předcházení stejným chybám
+* Automatizace práce
