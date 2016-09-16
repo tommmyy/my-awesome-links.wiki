@@ -276,7 +276,11 @@ System.out.println(mockedList.get(0));
 // the following prints "null" because get(999) was not stubbed
 System.out.println(mockedList.get(999));
 ```
+
+### Spy
+* [Using Spy and Mockito](http://www.baeldung.com/mockito-spy)
+
 # Reference
-[jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
-[PowerMock](https://github.com/jayway/powermock)
-[Does TDD make sense in a Functional language?](https://www.quora.com/Does-TDD-make-sense-in-a-functional-language)
+* [jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
+* [PowerMock](https://github.com/jayway/powermock)
+* [Does TDD make sense in a Functional language?](https://www.quora.com/Does-TDD-make-sense-in-a-functional-language)
