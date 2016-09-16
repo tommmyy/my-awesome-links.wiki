@@ -143,3 +143,18 @@ class MathSpec extends Specification {
 * [SpringJUnit4ClassRunner](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/test/context/junit4/SpringJUnit4ClassRunner.html)
 * Při sdílení Spring kontextu **vždy** používat `@BeforeClass` a `@AfterClass` a uklízet po sobě
 
+```java
+assertThat(x, is(3));
+assertThat(x, is(not(4)));
+assertThat(responseString, either(containsString("color")).or(containsString("colour")));
+assertThat(myList, hasItem("3"));
+
+@Test(expected = Exception.class)
+
+@Test(timeout=1000)
+
+@Ignore
+```
+
+
+
