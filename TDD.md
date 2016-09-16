@@ -305,15 +305,39 @@ Metodika způsobu vývoje SW.
 
 ## Piškvorky
 
-**bottom-up**
+Přístupy:
+**Bottom-up**
 int[][] board;
 UI-Controllers-Domain Model-Data Access - DB Scheme
 
 **Outside-in**
 Od business hodnoty. Řešíme problém, nikoliv technické detaily
   
-# [The Transformation Priority Premise](https://8thlight.com/blog/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html)
+Outside-in is way to go!  
+  
+## [The Transformation Priority Premise](https://8thlight.com/blog/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html)
 * Metodika pro refaktor
+
+## [Three Laws of TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+1. You are not allowed to write any production code unless it is to make a failing unit test pass.
+2. You are not allowed to write any more of a unit test than is sufficient to fail; and compilation failures are failures.
+3. You are not allowed to write any more production code than is sufficient to pass the one failing unit test.
+
+Autorem je "Uncle Bob" - má Youtube channel
+
+## Practices
+* **Ideální je jeden assert na test**
+* Write the simplest code to pass the test
+* write assertions first, act later
+* Minimize assertions in each test
+* Do not introduce dependencies etween tests
+* Use mocks
+* Do not use base classes
+* Use setup and tear-down methods
+
+## Naming Conventions
+
+>Když nevím, tak tam napíšu "Jahoda", později mě něco smysluplného napadne.
 
 
 # Reference
