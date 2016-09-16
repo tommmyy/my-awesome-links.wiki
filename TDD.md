@@ -123,3 +123,19 @@ class MathSpec extends Specification {
     }
 }
 ```
+
+## [Arquillian](http://arquillian.org/)
+* Rozšíření JUnitu
+* Primárně integrační testování
+
+## jUnit
+* udával trend testování
+* nepsaný standard
+
+`@BeforeClass`
+`@Before`
+`@Test`
+`@After`
+`@AfterClass`
+
+* [SpringJUnit4ClassRunner](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/test/context/junit4/SpringJUnit4ClassRunner.html)
