@@ -281,6 +281,8 @@ System.out.println(mockedList.get(999));
 * [Using Spy and Mockito](http://www.baeldung.com/mockito-spy)
 
 # Reference
+* [Clean Code](https://www.google.cz/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiG4e3Vz5PPAhVoJ5oKHbM-B6IQFggbMAA&url=https%3A%2F%2Fwww.amazon.com%2FClean-Code-Handbook-Software-Craftsmanship%2Fdp%2F0132350882&usg=AFQjCNHJDnmWbqzqrhM5Lav_Z6k-PxQEKA&sig2=U_Wm_jEptmXkOgAvftXdnw)
+* [TDD by Example](https://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530) - must have
 * [jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
 * [PowerMock](https://github.com/jayway/powermock)
 * [Does TDD make sense in a Functional language?](https://www.quora.com/Does-TDD-make-sense-in-a-functional-language)
