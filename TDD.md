@@ -222,5 +222,11 @@ public class Fibonacci {
 }
 ```
 
+# Příklad FizzBuzz 
+* metoda _baby steps_
+* důraz na čitelnost a dobře pojmenované metody
+* při opakování kódu -> refaktor
+* **if** lze téměř vždy odstranit: dědičnost, `?:`, hash mapy, map/filter/reduce 
+
 # Reference
-[jUnit Wiki](https://github.com/junit-team/junit4/wiki/parameterized-tests)
+[jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
