@@ -110,7 +110,9 @@ list.stream().filter(s -> s.length() != 0).forEach((s) -> System.out.println(s) 
 * JUnit
 
 ## Spock
-```java
++ groovy
+
+```groovy
 class MathSpec extends Specification {
     def "maximum of two numbers"() {
         expect:
