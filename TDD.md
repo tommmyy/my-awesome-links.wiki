@@ -23,7 +23,7 @@
 * Chápou výhody automatizovaných testů, ale neví jak nato.
 * Pracují v tak rychle měnících se podmínkách, že náklady na tvorbu testu, převyšují jeho platnost.
 
-7 principů testování
+## 7 principů testování
 * Ukazuje přítomnost chyb - Může ukázat na přítomnost chyb
 * Vyčerpávájící testování je nemožné - Test. všech kombinací je nemožné (až na triviální případy)
 * Včasné testování  test. aktivity nesejí v rámcí živ. cyklu SW začít co nejdříve
@@ -32,3 +32,24 @@
 * Testování je závislé na kontextu  Test je vykonáváno odlišně v různých kontextech (banka X e-shop)
 * Falešná představa o neexistenci omylů - nalezení a opravení chyb nepomůže, když je systém nepozitelný
 
+## Úrovně test.
+### Testování komponent
+* Základ testování: Požadavky na komponenty, detailní návrh, kód
+* Objekty test.: Komponenty, programy, konverze dat, DB moduly
+* Typicky se realzuje přístupem k tesvanému k=du s pomocí unit test. framewirku
+* Chyby opravovny hned ber formální řízení
+
+### Integrační testování
+
+### Systémové testování
+* Testuje zasazení do prostředí - systém.
+* funkcionální specifikace, reporty a analýzy rizik
+* Objekty: Systémové, uživ. a operační manuály, konfig. systému a konfig. Data
+* Chování celého systému / produktu
+* Funkcionální i nefun. pož.
+
+### Akceptační test.
+* Byznys pravidla
+* Požadavky, reporty a analýzy rizik
+* Procesy, provozní a údržbové procesy uživ. postupy
+* Často realizované zákazníkem
