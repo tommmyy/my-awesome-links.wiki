@@ -280,6 +280,42 @@ System.out.println(mockedList.get(999));
 ### Spy
 * [Using Spy and Mockito](http://www.baeldung.com/mockito-spy)
 
+# BDD
+* Psaní testů jako scénáře
+* Scénáře mohou psát zákazníci
+* Hodně používáno v JavaScriptu
+* Pro Javu: [jBehave](http://jbehave.org/)
+
+# Zavádíme testy do projektu
+* Když příjde bug - napíšu failující test, následkně opravím
+* Nová věc - nový test
+* Test lze zavádět inkrementálně
+    * Nový kód
+    * Starý kód pokud se do něj šahá
+    
+# TDD
+Metodika způsobu vývoje SW.
+
+> TDD is not about testing!
+
+1. Red
+2. Green
+3. Refactor (**i testy**)
+4. Go to 1.
+
+## Piškvorky
+
+**bottom-up**
+int[][] board;
+UI-Controllers-Domain Model-Data Access - DB Scheme
+
+**Outside-in**
+Od business hodnoty. Řešíme problém, nikoliv technické detaily
+  
+# [The Transformation Priority Premise](https://8thlight.com/blog/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html)
+* Metodika pro refaktor
+
+
 # Reference
 * [Clean Code](https://www.google.cz/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiG4e3Vz5PPAhVoJ5oKHbM-B6IQFggbMAA&url=https%3A%2F%2Fwww.amazon.com%2FClean-Code-Handbook-Software-Craftsmanship%2Fdp%2F0132350882&usg=AFQjCNHJDnmWbqzqrhM5Lav_Z6k-PxQEKA&sig2=U_Wm_jEptmXkOgAvftXdnw)
 * [TDD by Example](https://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530) - must have
