@@ -75,5 +75,33 @@
 ```java
 // Lukáš Duspiva - ukázka
 List<String> list = new ArrayList<>();
-list.stream().filter(s -> s.length() == 0).forEach((s) -> System.out.println(s) );
+list.stream().filter(s -> s.length() != 0).forEach((s) -> System.out.println(s) );
 ```
+
+# Unit test
+* Rychlá zpětná vazba.
+
+* Izolované - Není potřeba stavět celý dům, když je potřeba testovat zvonek; unit testy by měly být 100% izolované od okolí a navzájem. Nemělo by je nijak ovlivnit pořadí v jakém jsou spuštěny nebo že zrovna nejde internet. 
+
+* Detailní a rychlá zpětná vazba - testy by měly prog. rychle poskytnout co nejdet. zpět. v o fung. k´du
+* Opakovatelné - Test mosí být spustitelý pro každého, nezávisle na tom jak má nastevené prostředí
+* Rychlé
+* Refactoring
+* Jednoduchost - kód testů by měl být co nejjjed. a co nejsnažší na pochopení. Určitě znáte sásadu DRY (do not repeat yourself). U testů ji narazmeme DAMP (Descriptive And Meaningful Phrases)
+
+# Metoda černé skříňky (black box testing)
+* Nemusíte znát implementaci.
+* Testuje pouze vstupy a výstupy
+
+# Metoda bílé skříňky (white box testing)
+* Skříňka se kontroluje i zevnitř, testy napasujeme na implementaci..
+
+# Testy, kdy?
+* Před? nebo po?
+
+## Po?
+* když jsou časté změnové požadavky
+> Při prototypech by testy psát neměly.
+
+# Frameworky
+* Spock, Groovy, Arquillian, JUnit
