@@ -337,7 +337,31 @@ Autorem je "Uncle Bob" - má Youtube channel
 
 ## Naming Conventions
 
->Když nevím, tak tam napíšu "Jahoda", později mě něco smysluplného napadne.
+> Když nevím, tak tam napíšu "Jahoda", později mě něco smysluplného napadne.
+
+## [Four Rules of Simple design](https://dzone.com/articles/4-rules-simple-design)
+
+1. Passes all the tests.
+2. Express every idea we need to express.
+3. Contains no duplication. (Nemyslí se ve smyslu kódu, ale logiky aplikace! Při změně by se mělo sahat na malý počet míst.)
+4. Minimized the number of classes, methods and other moving parts.
+
+## Packman
+
+__[Kata](http://codingdojo.org/cgi-bin/index.pl?KataPacMan)__
+
+* pacman is on a grid filled with dots
+ * pacman has a direction
+ * pacman moves on each tick
+ * user can rotate pacman
+ * pacman eats dots
+ * pacman wraps around 
+ * pacman stops on wall
+ * pacman will not rotate into a wall
+ * game score (levels completed, number of dots eaten in this level)
+ * monsters...
+ * levels
+ * animate pacman eating (mouth opens and closes)
 
 
 # Reference
