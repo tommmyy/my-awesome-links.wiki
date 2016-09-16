@@ -104,4 +104,20 @@ list.stream().filter(s -> s.length() != 0).forEach((s) -> System.out.println(s) 
 > Při prototypech by testy psát neměly.
 
 # Frameworky
-* Spock, Groovy, Arquillian, JUnit
+* Spock, 
+* Groovy, 
+* Arquillian, 
+* JUnit
+
+## Spock
+```java
+class MathSpec extends Specification {
+    def "maximum of two numbers"() {
+        expect:
+        // exercise math method for a few different inputs
+        Math.max(1, 3) == 3
+        Math.max(7, 4) == 7
+        Math.max(0, 0) == 0
+    }
+}
+```
