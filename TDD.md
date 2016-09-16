@@ -228,5 +228,54 @@ public class Fibonacci {
 * při opakování kódu -> refaktor
 * **if** lze téměř vždy odstranit: dědičnost, `?:`, hash mapy, map/filter/reduce 
 
+# Mockování v testech
+
+## Stub
+* změna interface znamená změnu stubu
+
+## Mock
+* Mock je automaticky generovaná třída
+
+## Stub vs. Mock
+* Stub - fake implementace 
+     * znovupoužitelné
+* Mock - uplný fake, většinou skrze pomoc frameworku [Mockito](http://mockito.org/)
+    * Smart defaults
+    * pro větší test
+
+## [Mockito](http://mockito.org/)
+* Velmi pohodlné mockování
+* Jednoduchost na použití
+
+```java
+import static org.mockito.Mockito.*;
+
+// mock creation
+List mockedList = mock(List.class);
+
+// using mock object - it does not throw any "unexpected interaction" exception
+mockedList.add("one");
+mockedList.clear();
+
+// selective, explicit, highly readable verification
+verify(mockedList).add("one");
+verify(mockedList).clear();
+
+///////////////
+
+// you can mock concrete classes, not only interfaces
+LinkedList mockedList = mock(LinkedList.class);
+
+// stubbing appears before the actual execution
+when(mockedList.get(0)).thenReturn("first");
+
+// the following prints "first"
+System.out.println(mockedList.get(0));
+
+// the following prints "null" because get(999) was not stubbed
+System.out.println(mockedList.get(999));
+```
 # Reference
 [jUnit4 Wiki](https://github.com/junit-team/junit4/wiki)
+
+[PowerMock](https://github.com/jayway/powermock)
