@@ -104,6 +104,10 @@ list.stream().filter(s -> s.length() != 0).forEach((s) -> System.out.println(s) 
 > Při prototypech by testy psát neměly.
 
 # Frameworky
+Dnes se bude řešit pouze Java :(
+
+![Jaaava](http://memecrunch.com/meme/HW7R/java-alien-guy/image.jpg)
+
 * Spock, 
 * Groovy, 
 * Arquillian, 
@@ -217,3 +221,6 @@ public class Fibonacci {
     }
 }
 ```
+
+# Reference
+[jUnit Wiki](https://github.com/junit-team/junit4/wiki/parameterized-tests)
