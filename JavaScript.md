@@ -4,7 +4,7 @@
 * [Haskell in ES6](http://casualjavascript.com/?1)
 * [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide)
 * [Thinking in Ramda](http://randycoulman.com/blog/categories/thinking-in-ramda/)
-* [Ramnda Cookbook](https://github.com/ramda/ramda/wiki/Cookbook#make-an-object-out-of-keys-with-values-derived-from-them)
+* [Ramda Cookbook](https://github.com/ramda/ramda/wiki/Cookbook#make-an-object-out-of-keys-with-values-derived-from-them)
 
 ## Learning JS
 * [You Don't Know JS] (https://github.com/getify/You-Dont-Know-JS) - Free e-book series
