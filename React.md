@@ -5,12 +5,17 @@
 * [Egghead's React and Redux Cheetsheets](https://egghead.io/react-redux-cheatsheets)
 
 # React Component Libraries
+## Libraries
 * [Belle] (https://github.com/nikgraf/belle)
 * [Material UI] (https://github.com/callemall/material-ui) 
 * [Elemental UI] (https://github.com/elementalui/elemental) 
 * [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
 * [Toolbox] (http://react-toolbox.com/)
 * [grommet](https://github.com/grommet/grommet)
+
+## Articles
+* [Expressing Data Dependencies in React](https://medium.com/@dbow1234/expressing-data-dependencies-in-react-43a2004e04bc#.vgaz13q8l)
+
 
 # React Async Dependencies
 * [Redial](https://github.com/markdalgleish/redial)
