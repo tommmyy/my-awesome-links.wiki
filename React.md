@@ -4,8 +4,8 @@
 * [React Howto](https://github.com/petehunt/react-howto) - From Pete Hunt
 * [Egghead's React and Redux Cheetsheets](https://egghead.io/react-redux-cheatsheets)
 
-# React Component Libraries
-## Libraries
+# Components
+## Component Libraries
 * [Belle] (https://github.com/nikgraf/belle)
 * [Material UI] (https://github.com/callemall/material-ui) 
 * [Elemental UI] (https://github.com/elementalui/elemental) 
@@ -13,11 +13,16 @@
 * [Toolbox] (http://react-toolbox.com/)
 * [grommet](https://github.com/grommet/grommet)
 
-## Articles
-* [Expressing Data Dependencies in React](https://medium.com/@dbow1234/expressing-data-dependencies-in-react-43a2004e04bc#.vgaz13q8l)
+## Standalone Components
+### Rich Editors
+* [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 
+### Multistep form
+* [React Multistep](https://github.com/Srdjan/react-multistep)
+* [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
 
 # React Async Dependencies
+## Libraries
 * [Redial](https://github.com/markdalgleish/redial)
 * [AsyncProps](https://github.com/ryanflorence/async-props) - For React Router
 * [GroundControl](https://github.com/raisemarketplace/ground-control) -  For React Router and Redux
@@ -26,6 +31,9 @@
 * [React Transmit](https://github.com/RickWong/react-transmit)
 * [React Refetch](https://github.com/heroku/react-refetch) by Heroku
 * [Relay](https://github.com/facebook/relay) by Facebook - For GraphQL server
+
+## Articles
+* [Expressing Data Dependencies in React](https://medium.com/@dbow1234/expressing-data-dependencies-in-react-43a2004e04bc#.vgaz13q8l)
 
 # Redux
 * Getting Started with Redux - [Video](https://egghead.io/courses/getting-started-with-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_redux_course_notes)
@@ -38,11 +46,7 @@
 * [Tips to handle Authentication in Redux](https://medium.com/@MattiaManzati/tips-to-handle-authentication-in-redux-4d596e11bb21#.2h424sbws)
 * [React Redux JWT Auth Example](https://github.com/joshgeller/react-redux-jwt-auth-example)
 
-# Favourite Components
-* [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
-
 # Testing
-
 ## Testing Libraries
 * [Skin Deep](https://github.com/glenjamin/skin-deep/)
 * [Enzyme](https://github.com/airbnb/enzyme) - Also using shallow render; more popular; but maybe [is not ideal](https://github.com/glenjamin/skin-deep/issues/54#issuecomment-211540037)
@@ -54,10 +58,6 @@
 * [Unit testing React components without a DOM](http://simonsmith.io/unit-testing-react-components-without-a-dom/) - With skin-deep
 * [The missing piece to the React Testing Puzzle](https://medium.com/@bruderstein/the-missing-piece-to-the-react-testing-puzzle-c51cd30df7a0#.3hvt3wxbj)
 * [Universal React you are Doing it Wrong](http://jamesknelson.com/universal-react-youre-doing-it-wrong/)
-
-# Multistep form
-* [React Multistep](https://github.com/Srdjan/react-multistep)
-* [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
 
 # Misc
 * [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
