@@ -20,6 +20,7 @@
 ## Styleguides
 
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
+* [React Styleguidist](https://github.com/sapegin/react-styleguidist)
 
 
 ### Multistep form
