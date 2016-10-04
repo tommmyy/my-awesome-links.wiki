@@ -17,6 +17,11 @@
 ### Rich Editors
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 
+## Styleguides
+
+* [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
+
+
 ### Multistep form
 * [React Multistep](https://github.com/Srdjan/react-multistep)
 * [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
