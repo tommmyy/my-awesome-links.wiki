@@ -1,4 +1,21 @@
-# Releasing a new version to NPM
+# NPM
+
+## URL Alias
+```
+https://www.npm.im/<package>
+```
+
+refers to 
+```
+https://www.npmjs.com/package/<package>
+```
+
+## Publish and Info
+
+```
+npm publish
+npm info <name_of_your_package>
+```
 
 # GIT
 ## Staging
