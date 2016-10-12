@@ -55,6 +55,7 @@
 * [10 Tips for Better Redux Architecture](https://medium.com/javascript-scene/10-tips-for-better-redux-architecture-69250425af44#.f2kmd2c1x)
 * [Tips to handle Authentication in Redux](https://medium.com/@MattiaManzati/tips-to-handle-authentication-in-redux-4d596e11bb21#.2h424sbws)
 * [React Redux JWT Auth Example](https://github.com/joshgeller/react-redux-jwt-auth-example)
+* [Redux App Example](https://github.com/emmenko/redux-react-router-async-example/) - Async router, react-intl
 
 # Testing
 ## Testing Libraries
