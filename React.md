@@ -17,6 +17,10 @@
 ### Rich Editors
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 
+### Routing
+* [pegasus-loader](https://github.com/tazsingh/pegasus-loader)
+
+
 ## Styleguides
 
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
