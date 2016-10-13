@@ -20,6 +20,8 @@
 ### Routing
 * [pegasus-loader](https://github.com/tazsingh/pegasus-loader)
 
+### Charts
+* [react-highcharts](https://github.com/kirjs/react-highcharts)
 
 ## Styleguides
 
