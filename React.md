@@ -59,6 +59,7 @@
 * [React Redux JWT Auth Example](https://github.com/joshgeller/react-redux-jwt-auth-example)
 * [Redux App Example](https://github.com/emmenko/redux-react-router-async-example/) - Async router, react-intl
 * [Realworld Example App](https://github.com/gothinkster/react-redux-realworld-example-app) - pagination
+* [React Redux Universal Hot Example](https://github.com/erikras/react-redux-universal-hot-example)
 
 # Testing
 ## Testing Libraries
