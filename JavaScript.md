@@ -21,6 +21,7 @@
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
 * [Deku](https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
 * [Riot](https://github.com/riot/riot) - A React-like user interface micro-library
+* [Preact](https://preactjs.com/) - Minimalistic implementation of React
 
 ## Component Libraries
 * [Riot MUI](http://kysonic.github.io/riot-mui/)
