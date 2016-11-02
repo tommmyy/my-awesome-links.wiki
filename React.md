@@ -23,6 +23,10 @@
 ### Charts
 * [react-highcharts](https://github.com/kirjs/react-highcharts)
 
+### Formatting Inputs
+* [React Numeric Input](https://github.com/vlad-ignatov/react-numeric-input)
+* [React Number Format](https://github.com/s-yadav/react-number-format)
+
 ## Styleguides
 
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
