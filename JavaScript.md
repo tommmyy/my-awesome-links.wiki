@@ -41,3 +41,7 @@
 ## Other
 * [JS Finite State Machine] (https://github.com/jakesgordon/javascript-state-machine)
 * [Connect History API fallback](https://github.com/bripkens/connect-history-api-fallback) - BrowserSync middleware for handling html5 urls
+
+## Formatting
+* [Numeral](http://http://numeraljs.com/) - numbers, currency...
+* [Numbro](http://numbrojs.com/) - fork of Numeral
