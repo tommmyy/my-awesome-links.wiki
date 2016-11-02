@@ -22,6 +22,9 @@
 * [Deku](https://github.com/anthonyshort/deku) - Functional UI Library based on JSX and VDOM
 * [Riot](https://github.com/riot/riot) - A React-like user interface micro-library
 * [Preact](https://preactjs.com/) - Minimalistic implementation of React
+* [Cycle.js](https://cycle.js.org/)
+    * [Cycle.js Fundametals](https://egghead.io/courses/cycle-js-fundamentals) - Egghead tutorial
+    * [Some problems with React-Redux](http://staltz.com/some-problems-with-react-redux.html) - Comparation with React+Redux
 
 ## Component Libraries
 * [Riot MUI](http://kysonic.github.io/riot-mui/)
