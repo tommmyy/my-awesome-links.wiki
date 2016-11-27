@@ -6,3 +6,4 @@
 * [Parallel and Concurrent Programming in Haskell](http://chimera.labs.oreilly.com/books/1230000000929)
 * [H-99: Ninety-Nine Haskell Problems](https://wiki.haskell.org/99_questions)
 * [Learn Haskell for Greater Good](http://learnyouahaskell.com/)
+* [john-carmack-thoughts-on-haskell](http://functionaltalks.org/2013/08/26/john-carmack-thoughts-on-haskell/)
