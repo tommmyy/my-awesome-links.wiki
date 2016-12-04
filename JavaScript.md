@@ -5,6 +5,7 @@
 * [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide)
 * [Thinking in Ramda](http://randycoulman.com/blog/categories/thinking-in-ramda/)
 * [Ramda Cookbook](https://github.com/ramda/ramda/wiki/Cookbook#make-an-object-out-of-keys-with-values-derived-from-them)
+* [Functors, applicatives and monads in pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
 
 ## Learning JS
 * [You Don't Know JS] (https://github.com/getify/You-Dont-Know-JS) - Free e-book series
