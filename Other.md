@@ -8,6 +8,6 @@
 * [Haste](http://haste-lang.org/) - Quick Haskell compiler
 * [Idris](http://www.idris-lang.org/) - Haskell-like language with Dependent Types
 
-
 # Misc
 * [Cuncurency vs. Parallelism](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
+* [Collection of Excercises for programming](https://adriann.github.io/programming_problems.html)
