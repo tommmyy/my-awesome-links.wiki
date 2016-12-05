@@ -1,6 +1,6 @@
 # How to add property to object based on its other properties
 
-```
+```js
 const add1ToX = R.compose(R.add(1), R.prop('x'))
 const computeY = R.converge(R.assoc('y'), [add1ToX, R.identity)]));
 
