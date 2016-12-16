@@ -2,7 +2,9 @@
 ## Go Functional
 * [Practical Intro to Monads in JS](https://tech.evojam.com/2016/02/22/practical-intro-to-monads-in-javascript/) - See author profile for another parts
 * [Haskell in ES6](http://casualjavascript.com/?1)
-* [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide)
+* [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide) - By DrBoolean
+* [Professor Frisby Introduces Composable Functional JavaScript](https://egghead.io/courses/professor-frisby-introduces-composable-functional-javascript) - EggHead series from Dr. Boolean
+* Oh Composable World! [Video](https://www.youtube.com/watch?v=Fk--XUEorvc&feature=youtu.be&t=3h1m31s) | [Code](https://github.com/DrBoolean/Oh-Composable-World) - Dr. Boolean intro to composing React App
 * [Thinking in Ramda](http://randycoulman.com/blog/categories/thinking-in-ramda/)
 * [Ramda Cookbook](https://github.com/ramda/ramda/wiki/Cookbook#make-an-object-out-of-keys-with-values-derived-from-them)
 * [Functors, applicatives and monads in pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
