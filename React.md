@@ -27,6 +27,9 @@
 * [React Numeric Input](https://github.com/vlad-ignatov/react-numeric-input)
 * [React Number Format](https://github.com/s-yadav/react-number-format)
 
+### Other
+* [React Skylight](http://marcio.github.io/react-skylight/) - Modals
+
 ## Styleguides
 
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
