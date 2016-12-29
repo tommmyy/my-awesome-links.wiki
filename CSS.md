@@ -10,6 +10,7 @@ List of useful links according to CSS technologies.
 
 # CSS Modules
 * [React Styleable](https://github.com/pluralsight/react-styleable)
+* [Styled JSX](https://github.com/zeit/styled-jsx)
 
 # Misc
 * [BEM vs. CSS-modules](http://jaketrent.com/post/i-love-css-modules)
