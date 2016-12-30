@@ -10,6 +10,28 @@ Favorite packages, shortcuts and more in Sublime Text 3 editor.
 - `ctrl-/` Toggle comments
 
 ## Packages
+### [Emmet](https://packagecontrol.io/packages/Emmet) - HTML&CSS snippets using HAML
+
+#### Basic Use Case
+**From:**
+(write)
+`h1+(ul>li.item-$$$>a)` 
+(hit tab)
+
+**To:**
+```html
+<h1></h1>
+<ul>
+	<li class="item-001"><a href=""></a></li>
+</ul> 
+```
+
+#### Shortcuts
+`tab` - haml to html
+`ctrl+shift+g` - wrapping
+
+
+### Others
 - FileSync
 - SassBeautify
 - PrettyJSON
