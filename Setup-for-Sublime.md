@@ -15,7 +15,7 @@ Favorite packages, shortcuts and more in Sublime Text 3 editor.
 #### Basic Use Case
 **From:**
 (write)
-`h1+(ul>li.item-$$$>a)` 
+`h1+(ul>li.item-$$$*3>a)` 
 (hit tab)
 
 **To:**
@@ -23,7 +23,9 @@ Favorite packages, shortcuts and more in Sublime Text 3 editor.
 <h1></h1>
 <ul>
 	<li class="item-001"><a href=""></a></li>
-</ul> 
+	<li class="item-002"><a href=""></a></li>
+	<li class="item-003"><a href=""></a></li>
+</ul>
 ```
 
 #### Shortcuts
