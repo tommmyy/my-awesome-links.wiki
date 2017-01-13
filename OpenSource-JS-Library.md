@@ -35,6 +35,11 @@ git commit -m "Desciption"
 ```
 git push origin <branch_name>
 ```
+## Push New Branch
+
+```
+git push -u origin <branch>
+```
 
 ## Switch to branch
 Creates branch and switch it.
