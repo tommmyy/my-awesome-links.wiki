@@ -3,6 +3,10 @@
 * [Lerna](https://lernajs.io/) 
 * [OAO](https://www.npmjs.com/package/oao) Yarn compatible 
 
+# Webpack
+
+* [Webpack Chain](https://www.npmjs.com/package/webpack-chain)
+
 # Grunt.js tasks
 
 * [time-grunt](https://github.com/sindresorhus/time-grunt) for visualization of time execution of the grunt tasks in project
