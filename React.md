@@ -68,6 +68,7 @@
 * [Redux App Example](https://github.com/emmenko/redux-react-router-async-example/) - Async router, react-intl
 * [Realworld Example App](https://github.com/gothinkster/react-redux-realworld-example-app) - pagination
 * [React Redux Universal Hot Example](https://github.com/erikras/react-redux-universal-hot-example)
+* [Multireducer](https://github.com/erikras/multireducer) - for modular Redux
 
 # Testing
 ## Testing Libraries
