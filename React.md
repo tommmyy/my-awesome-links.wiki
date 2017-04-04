@@ -30,6 +30,7 @@
 ### Other
 * [React Skylight](http://marcio.github.io/react-skylight/) - Modals
 * [React Loadable](https://github.com/thejameskyle/react-loadable) | [Intro](https://medium.com/@thejameskyle/react-loadable-2674c59de178#.aooucr6gw) - Per Component splitting
+* [React Blessed](https://github.com/Yomguithereal/react-blessed) - A React custom renderer for the blessed library. GUI in terminal!
 
 ## Styleguides
 
