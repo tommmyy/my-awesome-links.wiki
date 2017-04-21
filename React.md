@@ -56,6 +56,12 @@
 ## Articles
 * [Expressing Data Dependencies in React](https://medium.com/@dbow1234/expressing-data-dependencies-in-react-43a2004e04bc#.vgaz13q8l)
 
+# Fiber
+
+* [react-fiber-architecture](https://github.com/acdlite/react-fiber-architecture)
+* [basic idea](https://www.facebook.com/groups/2003630259862046/permalink/2054053404819731/)
+* [Lin Clark - A Cartoon Intro to Fiber](https://www.youtube.com/watch?v=ZCuYPiUIONs)
+
 # Redux
 * Getting Started with Redux - [Video](https://egghead.io/courses/getting-started-with-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_redux_course_notes)
 * Building React Applications with Idiomatic Redux - [Video](https://egghead.io/courses/building-react-applications-with-idiomatic-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_idiomatic_redux_course_notes)
