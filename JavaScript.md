@@ -53,3 +53,5 @@
 ## Formatting
 * [Numeral](http://http://numeraljs.com/) - numbers, currency...
 * [Numbro](http://numbrojs.com/) - fork of Numeral
+* [HUMPs](https://github.com/domchristie/humps) - camalize/decamelize
+* [cuid](https://github.com/ericelliott/cuid) - Generate random string
