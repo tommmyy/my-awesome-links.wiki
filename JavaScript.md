@@ -35,9 +35,9 @@
 * [React Component Libraries](https://github.com/tommmyy/my-dev-setup/wiki/React#react-component-libraries)
 
 ## Go Functional 
-* [Fantasy Land Specification] (https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
-* [Ramda] (http://ramdajs.com/) - JS functional library - auto curried, function first approach
-* [Lodash] (https://lodash.com/) - Main fork of Underscore
+* [Fantasy Land Specification](https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
+* [Ramda](http://ramdajs.com/) - JS functional library - auto curried, function first approach
+* [Lodash](https://lodash.com/) - Main fork of Underscore
 
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
