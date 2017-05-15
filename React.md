@@ -1,16 +1,16 @@
 # References
-* [Awesome React] (https://github.com/enaqx/awesome-react)
+* [Awesome React](https://github.com/enaqx/awesome-react)
 * [React/Redux Links](https://github.com/markerikson/react-redux-links)
 * [React Howto](https://github.com/petehunt/react-howto) - From Pete Hunt
 * [Egghead's React and Redux Cheetsheets](https://egghead.io/react-redux-cheatsheets)
 
 # Components
 ## Component Libraries
-* [Belle] (https://github.com/nikgraf/belle)
-* [Material UI] (https://github.com/callemall/material-ui) 
-* [Elemental UI] (https://github.com/elementalui/elemental) 
-* [React Bootstrap] (https://github.com/react-bootstrap/react-bootstrap) 
-* [Toolbox] (http://react-toolbox.com/)
+* [Belle](https://github.com/nikgraf/belle)
+* [Material UI](https://github.com/callemall/material-ui) 
+* [Elemental UI](https://github.com/elementalui/elemental) 
+* [React Bootstrap](https://github.com/react-bootstrap/react-bootstrap) 
+* [Toolbox](http://react-toolbox.com/)
 * [grommet](https://github.com/grommet/grommet)
 
 ## Standalone Components
