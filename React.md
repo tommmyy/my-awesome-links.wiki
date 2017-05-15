@@ -84,7 +84,7 @@
 * [Enzyme](https://github.com/airbnb/enzyme) - Also using shallow render; more popular; but maybe [is not ideal](https://github.com/glenjamin/skin-deep/issues/54#issuecomment-211540037)
 
 ## Articles
-* [List of links about testing React Components with TDD] (https://github.com/Cmdv/Essential-TDD-BDD-React-list)
+* [List of links about testing React Components with TDD](https://github.com/Cmdv/Essential-TDD-BDD-React-list)
 * [Testing Drag & Drop Components in React.js](https://reactjsnews.com/testing-drag-and-drop-components-in-react-js/) - TDD
 * [Approaching to Testing React Components](http://reactkungfu.com/2015/07/approaches-to-testing-react-components-an-overview/) - Testing structure and behaviour
 * [Unit testing React components without a DOM](http://simonsmith.io/unit-testing-react-components-without-a-dom/) - With skin-deep
@@ -92,12 +92,12 @@
 * [Universal React you are Doing it Wrong](http://jamesknelson.com/universal-react-youre-doing-it-wrong/)
 
 # Misc
-* [React-conf 2015, Ryan Florence] (https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
-* [Keo] (https://github.com/Wildhoney/Keo) - Functional React
-* [JS.coach] (https://js.coach/react) - React Catalog
-* [JSON Graph] (http://netflix.github.io/falcor/documentation/jsongraph.html)
-* [OM/Next Quick Start] (https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
-* [OM/Next Talk] (https://www.youtube.com/watch?v=ByNs9TG30E8)
+* [React-conf 2015, Ryan Florence](https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
+* [Keo](https://github.com/Wildhoney/Keo) - Functional React
+* [JS.coach](https://js.coach/react) - React Catalog
+* [JSON Graph](http://netflix.github.io/falcor/documentation/jsongraph.html)
+* [OM/Next Quick Start](https://github.com/omcljs/om/wiki/Quick-Start-(om.next))
+* [OM/Next Talk](https://www.youtube.com/watch?v=ByNs9TG30E8)
 * [How to Build your own React Boilerplate](https://github.com/gaearon/react-makes-you-sad#open-in-a-new-tab)
 * [React Hot Loader Boilerplate](https://github.com/leshow/react-hot-loader-boilerplate/) - Using 3.0.0-beta
 * [Calculator](https://github.com/panayi/calculator) - A calculator built with React, Redux and Ramda
