@@ -9,6 +9,7 @@
 * [Ramda Cookbook](https://github.com/ramda/ramda/wiki/Cookbook#make-an-object-out-of-keys-with-values-derived-from-them)
 * [Functors, applicatives and monads in pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
 * [Functional Programming in JS  with Practical Examples](https://medium.freecodecamp.com/functional-programming-in-js-with-practical-examples-part-1-87c2b0dbc276#.mbf0xauva)
+* [Fantas-eel-and-specification](http://www.tomharding.me/2017/03/03/fantas-eel-and-specification/) - Tom Hardy's series about Fantasy Land
 
 ## Learning JS
 * [You Don't Know JS] (https://github.com/getify/You-Dont-Know-JS) - Free e-book series
