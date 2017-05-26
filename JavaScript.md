@@ -12,8 +12,8 @@
 * [Fantas-eel-and-specification](http://www.tomharding.me/2017/03/03/fantas-eel-and-specification/) - Tom Hardy's series about Fantasy Land
 
 ## Learning JS
-* [You Don't Know JS] (https://github.com/getify/You-Dont-Know-JS) - Free e-book series
-* [Transform your code like Optimus Prime: ASTs for Beginners] (https://www.youtube.com/watch?v=WO7H2NHmN18&feature=youtu.be)
+* [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) - Free e-book series
+* [Transform your code like Optimus Prime: ASTs for Beginners](https://www.youtube.com/watch?v=WO7H2NHmN18&feature=youtu.be)
 
 ## Other
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
@@ -48,7 +48,7 @@
 * [AVA](https://github.com/avajs/ava) - Quick - proprietary syntax
 
 ## Other
-* [JS Finite State Machine] (https://github.com/jakesgordon/javascript-state-machine)
+* [JS Finite State Machine](https://github.com/jakesgordon/javascript-state-machine)
 * [Connect History API fallback](https://github.com/bripkens/connect-history-api-fallback) - BrowserSync middleware for handling html5 urls
 
 ## Formatting
