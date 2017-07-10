@@ -77,6 +77,7 @@
 * [Realworld Example App](https://github.com/gothinkster/react-redux-realworld-example-app) - pagination
 * [React Redux Universal Hot Example](https://github.com/erikras/react-redux-universal-hot-example)
 * [Multireducer](https://github.com/erikras/multireducer) - for modular Redux
+* [Redux Actions](https://github.com/acdlite/redux-actions) - usefull helper functions over Flux Standard Actions
 
 # Testing
 ## Testing Libraries
