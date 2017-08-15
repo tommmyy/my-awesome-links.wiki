@@ -31,6 +31,7 @@
 * [React Skylight](http://marcio.github.io/react-skylight/) - Modals
 * [React Loadable](https://github.com/thejameskyle/react-loadable) | [Intro](https://medium.com/@thejameskyle/react-loadable-2674c59de178#.aooucr6gw) - Per Component splitting
 * [React Blessed](https://github.com/Yomguithereal/react-blessed) - A React custom renderer for the blessed library. GUI in terminal!
+* [React Dream](https://github.com/xaviervia/react-dream) Algebras for React's component
 
 ## Styleguides
 
@@ -53,7 +54,6 @@
 * [React Refetch](https://github.com/heroku/react-refetch) by Heroku
 * [Relay](https://github.com/facebook/relay) by Facebook - For GraphQL server
 * [Apollo](apollodata.com) Alternative to Relay, with Redux integration
-* [React Dream](https://github.com/xaviervia/react-dream) Algebras for React's component
 
 ## Articles
 * [Expressing Data Dependencies in React](https://medium.com/@dbow1234/expressing-data-dependencies-in-react-43a2004e04bc#.vgaz13q8l)
