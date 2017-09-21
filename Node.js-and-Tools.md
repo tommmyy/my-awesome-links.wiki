@@ -3,6 +3,9 @@
 * [Lerna](https://lernajs.io/) 
 * [OAO](https://www.npmjs.com/package/oao) Yarn compatible 
 
+# NPM
+* [Verdaccio](https://github.com/verdaccio/verdaccio) Private NPM registry
+
 # Webpack
 
 * [Webpack Chain](https://www.npmjs.com/package/webpack-chain)
