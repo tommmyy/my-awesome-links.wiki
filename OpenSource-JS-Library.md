@@ -69,6 +69,11 @@ To remove a remote branch (if you know what you are doing!)
 git push origin :the_remote_branch
 ```
 
+## Changing remote origin 
+```
+git remote set-url origin git://new.url.here
+```
+
 ## Example: create repo in existing project
 
 ```
