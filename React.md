@@ -4,6 +4,9 @@
 * [React Howto](https://github.com/petehunt/react-howto) - From Pete Hunt
 * [Egghead's React and Redux Cheetsheets](https://egghead.io/react-redux-cheatsheets)
 
+# Patterns
+* [React Patterns](http://reactpatterns.com/)
+
 # Components
 ## Component Libraries
 * [Belle](https://github.com/nikgraf/belle)
