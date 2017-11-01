@@ -35,7 +35,8 @@
 * [React Loadable](https://github.com/thejameskyle/react-loadable) | [Intro](https://medium.com/@thejameskyle/react-loadable-2674c59de178#.aooucr6gw) - Per Component splitting
 * [React Blessed](https://github.com/Yomguithereal/react-blessed) - A React custom renderer for the blessed library. GUI in terminal!
 * [React Dream](https://github.com/xaviervia/react-dream) Algebras for React's component
-* [React Beautiful DnD](https://github.com/atlassian/react-beautiful-dnd) Drag&Dro
+* [React Beautiful DnD](https://github.com/atlassian/react-beautiful-dnd) Drag&Drop
+* [React Pickaday Component](https://github.com/voronianski/react-pikaday-component) Lightweight Datepicker
 
 ## Styleguides
 
