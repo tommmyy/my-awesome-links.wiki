@@ -1,0 +1,5 @@
+* [ClojureScript Synonyms](https://kanaka.github.io/clojurescript/web/synonym.html) — translation of common things from JavaScript into ClojureScript
+* [ClojureScript Cheatsheet](http://cljs.info/cheatsheet/) — a quick reference to a standard library of the language
+* [ClojureDocs](https://clojuredocs.org/) — documentation website
+* [Clojure Style Guide](https://github.com/bbatsov/clojure-style-guide) — a style guide to writing idiomatic Clojure code
+* [re-natal](https://github.com/drapanjanas/re-natal) - Native apps with CLJS
