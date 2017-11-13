@@ -56,6 +56,7 @@
 ## Other
 * [JS Finite State Machine](https://github.com/jakesgordon/javascript-state-machine)
 * [Connect History API fallback](https://github.com/bripkens/connect-history-api-fallback) - BrowserSync middleware for handling html5 urls
+* [Image Placeholders](https://github.com/aFarkas/lazysizes#lqipblurry-image-placeholderblur-up-image-technique)
 
 ## Formatting
 * [Numeral](http://http://numeraljs.com/) - numbers, currency...
