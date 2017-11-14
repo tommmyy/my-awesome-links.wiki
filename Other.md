@@ -11,3 +11,4 @@
 # Misc
 * [Cuncurency vs. Parallelism](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
 * [Collection of Excercises for programming](https://adriann.github.io/programming_problems.html)
+* [SKI calculus](https://goo.gl/MNtxXc)
