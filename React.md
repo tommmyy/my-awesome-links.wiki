@@ -85,6 +85,7 @@
 * [Multireducer](https://github.com/erikras/multireducer) - for modular Redux
 * [Redux Actions](https://github.com/acdlite/redux-actions) - usefull helper functions over Flux Standard Actions
 * [Redux in Nutshell](https://twitter.com/sharifsbeat/status/881294105866895360) - Amazing tweet from A.Sharif... how to rewrite Redux with Ramda
+* [RFC: Reuse complex components implemented in React plus Redux](https://github.com/reactjs/react-redux/issues/278)
 
 # Testing
 ## Testing Libraries
