@@ -26,6 +26,9 @@
 ## Async/Generators
 * [CO Demo](https://github.com/fedor/co_demo/) - Good comparation of async handling with generators. async/await is missing
 
+## Babel
+* [Babel Handbook](https://github.com/thejameskyle/babel-handbook) - How to write babel plugins
+
 # Libraries
 ## Application Frameworks/Libraries
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
