@@ -7,5 +7,5 @@ const computeY = R.converge(R.assoc('y'), [add1ToX, R.identity]);
 computeY({x: 1}); // {x: 1, y: 2}
 ```
 
-* (Building Redux-like reducers)[https://goo.gl/LeW5bx] - In Ramda REPL
+* [Building Redux-like reducers](https://goo.gl/LeW5bx) - In Ramda REPL
 
