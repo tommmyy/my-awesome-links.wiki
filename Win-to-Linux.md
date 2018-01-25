@@ -1,1 +1,1 @@
-* (BREW)[https://brew.sh]
+* [BREW](https://brew.sh)
