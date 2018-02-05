@@ -89,6 +89,10 @@
 * [RFC: Reuse complex components implemented in React plus Redux](https://github.com/reactjs/react-redux/issues/278)
 * [React-Redux Provide](https://loggur.github.io/react-redux-provide)
 
+# Another architectures
+
+* [calmm-js](https://github.com/calmm-js/documentation)
+
 # Testing
 ## Testing Libraries
 * [Skin Deep](https://github.com/glenjamin/skin-deep/)
