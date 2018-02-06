@@ -13,6 +13,9 @@
 * [Awesome FP](https://github.com/stoeffel/awesome-fp-js) - List of links
 * [Meiosis Architecture](https://github.com/foxdonut/meiosis)
 
+## Ramda
+* [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
+
 ## Learning JS
 * [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) - Free e-book series
 * [Transform your code like Optimus Prime: ASTs for Beginners](https://www.youtube.com/watch?v=WO7H2NHmN18&feature=youtu.be)
@@ -24,7 +27,7 @@
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
 
 ## Async/Generators
-* [CO Demo](https://github.com/fedor/co_demo/) - Good comparation of async handling with generators. async/await is missing
+* [CO Demo](https://github.com/fedor/co_demo/) - Good comparison of async handling with generators. async/await is missing
 
 ## Babel
 * [Babel Handbook](https://github.com/thejameskyle/babel-handbook) - How to write babel plugins
