@@ -88,6 +88,7 @@
 * [Redux in Nutshell](https://twitter.com/sharifsbeat/status/881294105866895360) - Amazing tweet from A.Sharif... how to rewrite Redux with Ramda
 * [RFC: Reuse complex components implemented in React plus Redux](https://github.com/reactjs/react-redux/issues/278)
 * [React-Redux Provide](https://loggur.github.io/react-redux-provide)
+* [redux-ui](https://github.com/tonyhb/redux-ui) - automatic creation of ui reducers
 
 # Another architectures
 
