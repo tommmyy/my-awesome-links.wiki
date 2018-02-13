@@ -89,4 +89,17 @@ git push -u origin master
 ```
 git tag <version>
 git push --tags
+```
+
+## Example: Blame for the line 100 in the file
+
+```
+git blame -L 100 -- some_file_path
+```
+
+## Example: Show log for the line 100 in the file
+
+```
+git log -L 100,100:some_file_path
+```
 
