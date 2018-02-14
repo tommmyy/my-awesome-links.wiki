@@ -1,4 +1,4 @@
-* [BREW](https://brew.sh)
+* [Brew](https://brew.sh) - Package manager
 * Nano
   - Minimalistic text editor 
   - Already installed
