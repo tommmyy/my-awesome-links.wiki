@@ -1,8 +1,7 @@
 * [Brew](https://brew.sh) - Package manager
-* Nano
-  - Minimalistic text editor 
+* Nano - Minimalistic text editor 
   - Already installed
   - `nano`
-* [MC Edit](www.mcedit.net/) 
+* [MC Edit](www.mcedit.net/) - Norton Commander-like editor
   - `brew install mc` and write `mc`
-  - Norton Commander-like editor
+  
