@@ -103,3 +103,7 @@ git blame -L 100 -- some_file_path
 git log -L 100,100:some_file_path
 ```
 
+## Sync masters of between fork
+1. https://help.github.com/articles/configuring-a-remote-for-a-fork/
+2. https://help.github.com/articles/syncing-a-fork/
+
