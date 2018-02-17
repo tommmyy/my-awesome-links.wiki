@@ -1,7 +1,8 @@
 * [Vim Awesome](https://vimawesome.com/)
 * [Vim Adventures](https://vim-adventures.com/)
 * [nobleach/dotfiles/.vimrc](https://github.com/nobleach/dotfiles/blob/master/.vimrc) - Web based vimrc
-* [Github dotfiles](http://dotfiles.github.io/) - Milions of dotfiles
+* [Github does dotfiles](http://dotfiles.github.io/) - Milions of dotfiles
+* [Managing dotfiles with stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
 
 ## Plugins
 
