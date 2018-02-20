@@ -1,6 +1,16 @@
+## Basics
+
 * [Vim Awesome](https://vimawesome.com/)
 * [Vim Adventures](https://vim-adventures.com/)
+
+## Other
+
+* [tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
+
+## dotfiles
+
 * [nobleach/dotfiles/.vimrc](https://github.com/nobleach/dotfiles/blob/master/.vimrc) - Web based vimrc
+* [colbycheeze/dotfiles](https://github.com/colbycheeze/dotfiles) - colbycheeze's dotfiles 
 * [Github does dotfiles](http://dotfiles.github.io/) - Milions of dotfiles
 * [Managing dotfiles with stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
 
