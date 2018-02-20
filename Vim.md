@@ -9,7 +9,7 @@
 
 ## Other
 
-* [\tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
+* [tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
 * [Touchtyping special symbols](https://www.how-to-type.com/touch-typing-lessons/how-to-type-symbols/)
 
 ## dotfiles
