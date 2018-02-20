@@ -3,6 +3,10 @@
 * [Vim Awesome](https://vimawesome.com/)
 * [Vim Adventures](https://vim-adventures.com/)
 
+# Screencasts
+
+* [Darek Wyatt](http://derekwyatt.org/vim/tutorials/) - The guy has great sence of humor
+
 ## Other
 
 * [tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
