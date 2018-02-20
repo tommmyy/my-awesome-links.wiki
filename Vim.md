@@ -1,4 +1,4 @@
-## Basics
+# Basics
 
 * [Vim Awesome](https://vimawesome.com/)
 * [Vim Adventures](https://vim-adventures.com/)
@@ -7,9 +7,12 @@
 
 * [Darek Wyatt](http://derekwyatt.org/vim/tutorials/) - The guy has great sence of humor
 
-## Other
+# Other
 
 * [tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
+
+# Touchtyping
+
 * [Touchtyping special symbols](https://www.how-to-type.com/touch-typing-lessons/how-to-type-symbols/) - free excersises
 * Reminder of figering:
 
