@@ -6,4 +6,5 @@
 
 ## Plugins
 
- * [Pathogen.vim](https://github.com/tpope/vim-pathogen) - Manager for Vim plugins 
+ * [Pathogen.vim](https://github.com/tpope/vim-pathogen) - Manager for Vim plugins (not needed in v8)
+ * [Ale](https://github.com/w0rp/ale) - Async linting engine
