@@ -12,6 +12,8 @@
 * [tmux && vim](https://www.youtube.com/watch?v=YD9aFIvlQYs) - colbycheeze's tutorial
 * [Touchtyping special symbols](https://www.how-to-type.com/touch-typing-lessons/how-to-type-symbols/)
 
+<img src="http://www.psani-deseti.cz/images-local/cs/klavesnica.png" />
+
 ## dotfiles
 
 * [nobleach/dotfiles/.vimrc](https://github.com/nobleach/dotfiles/blob/master/.vimrc) - Web based vimrc
