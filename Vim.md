@@ -13,6 +13,7 @@
 
 # Touchtyping
 
+* [nedatluj.cz](ttps://www.nedatluj.cz/) - Czech keyboard
 * [Touchtyping special symbols](https://www.how-to-type.com/touch-typing-lessons/how-to-type-symbols/) - free excersises
 * Reminder of figering:
 
