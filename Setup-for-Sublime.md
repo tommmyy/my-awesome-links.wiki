@@ -9,6 +9,9 @@ Favorite packages, shortcuts and more in Sublime Text 3 editor.
 - `ctrl-shift-h`  Format (HTML/CSS/JS Beautify)
 - `ctrl-/` Toggle comments
 
+## Other
+- [Leveraging Prettier-eslint in Sublime](http://slashwhatever.com/code/leveraging-prettier-eslint-sublime/)
+
 ## Packages
 ### [Emmet](https://packagecontrol.io/packages/Emmet) - HTML&CSS snippets using HAML
 
