@@ -14,6 +14,7 @@
 # Touchtyping
 
 * [nedatluj.cz](ttps://www.nedatluj.cz/) - Czech keyboard
+* [psanihrave.cz](https://www.psanihrave.cz/) - Not free
 * [Touchtyping special symbols](https://www.how-to-type.com/touch-typing-lessons/how-to-type-symbols/) - free excersises
 * Reminder of figering:
 
