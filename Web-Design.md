@@ -2,6 +2,8 @@
 * [UI Movement](https://uimovement.com/)
 * [UI Patterns](http://ui-patterns.com/)
 * [How and Why to Create a Pattern Library](https://boagworld.com/design/pattern-library/)
+* [Animation tips](https://uxdesign.cc/good-to-great-ui-animation-tips-7850805c12e5)
+* [Motion manifesto] (https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
 
 ## Pattern Libraries
 * [Mailchimp](http://ux.mailchimp.com/patterns)
