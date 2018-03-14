@@ -49,6 +49,7 @@
 
 ## Go Functional 
 * [Fantasy Land Specification](https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
+* [Static Land](https://github.com/rpominov/static-land) - Algebraic JavaScript Specification based on Fantasy Land
 * [Ramda](http://ramdajs.com/) - JS functional library - auto curried, function first approach
 * [Lodash](https://lodash.com/) - Main fork of Underscore
 
