@@ -18,3 +18,4 @@ brew tap caskroom/versions
 * [MC Edit](www.mcedit.net/) - Norton Commander-like editor
   - `brew install mc` and write `mc`
 * [tree](http://mama.indstate.edu/users/ice/tree)
+* Zsh theme - (Pure)[https://github.com/sindresorhus/pure]
