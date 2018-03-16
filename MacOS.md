@@ -18,4 +18,8 @@ brew tap caskroom/versions
 * [MC Edit](www.mcedit.net/) - Norton Commander-like editor
   - `brew install mc` and write `mc`
 * [tree](http://mama.indstate.edu/users/ice/tree)
-* Zsh theme - (Pure)[https://github.com/sindresorhus/pure]
+
+# Oh-my-zsh setup
+* [Pure](https://github.com/sindresorhus/pure)
+* [Droid Sans Mono](https://www.fontsquirrel.com/fonts/droid-sans-mono)
+* [Tommorow Night Blue](https://github.com/twokul/oh-my-zsh/blob/master/code-themes/Tomorrow%20Night%20Bright.itermcolors)
