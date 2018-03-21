@@ -51,7 +51,8 @@
 * [Fantasy Land Specification](https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
 * [Static Land](https://github.com/rpominov/static-land) - Algebraic JavaScript Specification based on Fantasy Land
 * [Ramda](http://ramdajs.com/) - JS functional library - auto curried, function first approach
-* [Lodash](https://lodash.com/) - Main fork of Underscore
+* [partial.lenses](https://github.com/calmm-js/partial.lenses) - Ramda compatible Optics!
+* [Shades](https://github.com/jamesmcnamara/shades) - Template based Optics
 
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
