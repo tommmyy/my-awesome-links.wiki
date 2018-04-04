@@ -6,6 +6,7 @@
 
 # Patterns
 * [React Patterns](http://reactpatterns.com/)
+* [React Bits](https://github.com/vasanthk/react-bits)
 
 # Components
 ## Component Libraries
