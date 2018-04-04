@@ -16,6 +16,7 @@
 * [React Bootstrap](https://github.com/react-bootstrap/react-bootstrap) 
 * [Toolbox](http://react-toolbox.com/)
 * [grommet](https://github.com/grommet/grommet)
+* [pinterest/gestalt](https://github.com/pinterest/gestalt)
 
 ## Standalone Components
 ### Rich Editors
