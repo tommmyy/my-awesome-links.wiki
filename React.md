@@ -41,6 +41,7 @@
 * [React Beautiful DnD](https://github.com/atlassian/react-beautiful-dnd) Drag&Drop
 * [React Pickaday Component](https://github.com/voronianski/react-pikaday-component) Lightweight Datepicker
 * [React Linkkify](https://www.npmjs.com/package/react-linkify) React component to parse links (urls, emails, etc.) in text into clickable links
+* [React Demos](https://github.com/ruanyf/react-demos)
 
 ## Styleguides
 
