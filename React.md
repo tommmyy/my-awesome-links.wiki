@@ -43,6 +43,10 @@
 * [React Linkkify](https://www.npmjs.com/package/react-linkify) React component to parse links (urls, emails, etc.) in text into clickable links
 * [React Demos](https://github.com/ruanyf/react-demos)
 
+## Styled components
+* [styles-system](http://jxnblk.com/styled-system) Design system utilities for styled-components
+* [grid-styles](https://github.com/jxnblk/grid-styled) Responsive React grid system built with styled-components
+
 ## Styleguides
 
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
