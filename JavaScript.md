@@ -12,6 +12,7 @@
 * [Fantas-eel-and-specification](http://www.tomharding.me/2017/03/03/fantas-eel-and-specification/) - Tom Hardy's series about Fantasy Land
 * [Awesome FP](https://github.com/stoeffel/awesome-fp-js) - List of links
 * [Meiosis Architecture](https://github.com/foxdonut/meiosis)
+* [JavaScript Allongé](https://leanpub.com/javascriptallongesix/read) - Great book
 
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
