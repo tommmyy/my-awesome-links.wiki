@@ -128,3 +128,4 @@
 * [React Hot Loader Boilerplate](https://github.com/leshow/react-hot-loader-boilerplate/) - Using 3.0.0-beta
 * [Calculator](https://github.com/panayi/calculator) - A calculator built with React, Redux and Ramda
 * [React-redux JWT authentification example](https://github.com/joshgeller/react-redux-jwt-auth-example/blob/master/src/routes/index.js)
+* [timkindberg/egghead-recompose](https://github.com/timkindberg/egghead-recompose) - examples from recompose egghead course
