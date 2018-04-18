@@ -21,6 +21,7 @@
 * [grommet](https://github.com/grommet/grommet)
 * [pinterest/gestalt](https://github.com/pinterest/gestalt)
 * [rebass](http://jxnblk.com/rebass/) React UI component library & design system, built with styled-components and styled-system
+* [primereact](https://github.com/primefaces/primereact)
 
 ## Standalone Components
 ### Rich Editors
