@@ -5,3 +5,5 @@
 * [ClojureDocs](https://clojuredocs.org/) — documentation website
 * [Clojure Style Guide](https://github.com/bbatsov/clojure-style-guide) — a style guide to writing idiomatic Clojure code
 * [re-natal](https://github.com/drapanjanas/re-natal) - Native apps with CLJS
+
+* [reframe-realworld-example-app](https://github.com/gothinkster/clojurescript-reframe-realworld-example-app)
