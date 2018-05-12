@@ -7,3 +7,4 @@
 * [re-natal](https://github.com/drapanjanas/re-natal) - Native apps with CLJS
 
 * [reframe-realworld-example-app](https://github.com/gothinkster/clojurescript-reframe-realworld-example-app)
+* [Brave Clojure](https://www.braveclojure.com/getting-started/) - E-book
