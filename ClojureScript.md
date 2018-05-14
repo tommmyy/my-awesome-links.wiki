@@ -8,3 +8,4 @@
 
 * [reframe-realworld-example-app](https://github.com/gothinkster/clojurescript-reframe-realworld-example-app)
 * [Brave Clojure](https://www.braveclojure.com/getting-started/) - E-book
+* [point-free Clojure](https://vimeo.com/8665159)
