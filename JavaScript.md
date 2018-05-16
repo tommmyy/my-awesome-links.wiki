@@ -1,3 +1,6 @@
+# General
+* [News in ES2016-18](https://medium.freecodecamp.org/here-are-examples-of-everything-new-in-ecmascript-2016-2017-and-2018-d52fa3b5a70e)
+
 # Tutorials
 ## Go Functional
 * [Practical Intro to Monads in JS](https://tech.evojam.com/2016/02/22/practical-intro-to-monads-in-javascript/) - See author profile for another parts
