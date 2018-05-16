@@ -23,3 +23,6 @@ brew tap caskroom/versions
 * [Pure](https://github.com/sindresorhus/pure)
 * [Droid Sans Mono](https://www.fontsquirrel.com/fonts/droid-sans-mono)
 * [Tommorow Night Blue](https://github.com/twokul/oh-my-zsh/blob/master/code-themes/Tomorrow%20Night%20Bright.itermcolors)
+
+# Shortcuts
+`cmd+^` - visual focus on the cursor
