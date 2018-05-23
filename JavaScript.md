@@ -21,6 +21,9 @@
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
 
+## Immutable.js 
+* [Missing manual for Immutable.js](http://untangled.io/the-missing-immutable-js-manual/)
+
 ## Learning JS
 * [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) - Free e-book series
 * [Transform your code like Optimus Prime: ASTs for Beginners](https://www.youtube.com/watch?v=WO7H2NHmN18&feature=youtu.be)
