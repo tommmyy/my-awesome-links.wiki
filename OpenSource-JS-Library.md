@@ -109,5 +109,5 @@ git log -L 100,100:some_file_path
 
 ## Apply stash to different repo
 
-(https://gist.github.com/alexeds/3641372)[https://gist.github.com/alexeds/3641372]
+https://gist.github.com/alexeds/3641372
 
