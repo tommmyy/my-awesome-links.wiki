@@ -107,3 +107,7 @@ git log -L 100,100:some_file_path
 1. https://help.github.com/articles/configuring-a-remote-for-a-fork/
 2. https://help.github.com/articles/syncing-a-fork/
 
+## Apply stash to different repo
+
+(https://gist.github.com/alexeds/3641372)[https://gist.github.com/alexeds/3641372]
+
