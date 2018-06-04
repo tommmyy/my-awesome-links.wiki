@@ -3,6 +3,9 @@
 * [Vim Awesome](https://vimawesome.com/)
 * [Vim Adventures](https://vim-adventures.com/)
 
+# Advanced
+* [You don't need more than one cursor in VIM](https://medium.com/@schtoeffel/you-don-t-need-more-than-one-cursor-in-vim-2c44117d51db)
+
 # Screencasts
 
 * [Darek Wyatt](http://derekwyatt.org/vim/tutorials/) - The guy has great sence of humor
