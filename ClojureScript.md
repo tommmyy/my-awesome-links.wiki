@@ -23,3 +23,19 @@
 # Mobile development
 * [cljsrn](http://cljsrn.org/) - CLJS + React Native
 * [re-natal](https://github.com/drapanjanas/re-natal) - Native apps with CLJS
+
+# DEV Stack
+https://github.com/bhauman/lein-figwheel
+
+# Notes
+https://medium.com/@roman01la/how-to-create-clojurescript-app-4e38778c4762
+## Create figwheel project
+```
+lein new figwheel cljs-demo-reagent -- --reagent
+cd cljs-demo-reagent
+lein figwheel
+```
+- run `ctrl+d` to end REPL 
+
+
+
