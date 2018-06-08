@@ -24,6 +24,9 @@
 * [cljsrn](http://cljsrn.org/) - CLJS + React Native
 * [re-natal](https://github.com/drapanjanas/re-natal) - Native apps with CLJS
 
+# Components
+* [rid3](https://github.com/gadfly361/rid3) - re-agent to d3
+
 # DEV Stack
 https://github.com/bhauman/lein-figwheel
 
