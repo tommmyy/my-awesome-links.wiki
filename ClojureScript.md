@@ -11,6 +11,7 @@
 
 # Other Resources
 * [Clojure-toolbox](https://www.clojure-toolbox.com/) - A categorised directory of libraries and tools for Clojure
+* [Clojure quotes](https://github.com/Azel4231/clojure-quotes/blob/master/generated.md)
 
 # Tutorials/Examples
 * [Modern CLJS](https://github.com/magomimmo/modern-cljs/tree/master/doc/second-edition) - Second edition of really detailed tutorial
