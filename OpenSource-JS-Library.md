@@ -26,31 +26,31 @@ git add .
 
 ## Commit
 
-```
+```sh
 git commit -m "Desciption"
 ```
 
 ## Push
 
-```
+```sh
 git push origin <branch_name>
 ```
 ## Push New Branch
 
-```
+```sh
 git push -u origin <branch>
 ```
 
 ## Switch to branch
 Creates branch and switch it.
 
-```
+```sh
 git fetch && git checkout -b <branch_name>
 ```
 
 ## Merge to master
 
-```
+```sh
 git checkout master
 git merge <branch_name>
 ```
@@ -58,25 +58,25 @@ git merge <branch_name>
 ## Remove branch
 
 To delete a local branch
-`
-```
+
+```sh
 git branch -d the_local_branch
 ```
 
 To remove a remote branch (if you know what you are doing!)
 
-```
+```sh
 git push origin :the_remote_branch
 ```
 
 ## Changing remote origin 
-```
+```sh
 git remote set-url origin git://new.url.here
 ```
 
 ## Example: create repo in existing project
 
-```
+```sh
 git init
 git add .
 git commit -m "first commit"
@@ -86,20 +86,20 @@ git push -u origin master
 
 ## Example: tag
 
-```
+```sh
 git tag <version>
 git push --tags
 ```
 
 ## Example: Blame for the line 100 in the file
 
-```
+```sh
 git blame -L 100 -- some_file_path
 ```
 
 ## Example: Show log for the line 100 in the file
 
-```
+```sh
 git log -L 100,100:some_file_path
 ```
 
@@ -111,3 +111,10 @@ git log -L 100,100:some_file_path
 
 https://gist.github.com/alexeds/3641372
 https://stackoverflow.com/questions/3973034/export-a-stash-to-another-computer
+
+## Rebase all to initial commit
+
+```sh
+git rebase -i --root
+git push --force
+```
