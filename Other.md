@@ -15,6 +15,10 @@
 # Fonts
 * https://github.com/be5invis/Iosevka
 
+# CA
+* http://wac.36f4.edgecastcdn.net/0036F4/pub/www.wolframscience.com/nks/nks-ch2.pdf
+* https://www.wolframscience.com/nks/chap-3--the-world-of-simple-programs/
+
 # Misc
 * [Cuncurency vs. Parallelism](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
 * [Collection of Excercises for programming](https://adriann.github.io/programming_problems.html)
