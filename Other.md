@@ -20,6 +20,7 @@
 * https://www.wolframscience.com/nks/chap-3--the-world-of-simple-programs/
 
 # Misc
+* [Category theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) - e-book
 * [Cuncurency vs. Parallelism](http://stackoverflow.com/questions/1050222/concurrency-vs-parallelism-what-is-the-difference)
 * [Collection of Excercises for programming](https://adriann.github.io/programming_problems.html)
 * [SKI calculus](https://goo.gl/MNtxXc)
