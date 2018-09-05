@@ -8,6 +8,7 @@
 
 # Books
 * [Brave Clojure](https://www.braveclojure.com/getting-started/) - E-book
+* [Transforming Data with ClojureScript](http://langintro.com/cljsbook/) - E-book
 
 # Other Resources
 * [Clojure-toolbox](https://www.clojure-toolbox.com/) - A categorised directory of libraries and tools for Clojure
