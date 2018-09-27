@@ -17,6 +17,7 @@
 * [Awesome FP](https://github.com/stoeffel/awesome-fp-js) - List of links
 * [Meiosis Architecture](https://github.com/foxdonut/meiosis)
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix/read) - Great book
+* [Lambda Calculus - Fundamentals of Lambda Calculus & Functional Programming in JavaScript](https://www.youtube.com/watch?v=3VQ382QG-y4) - video
 
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
