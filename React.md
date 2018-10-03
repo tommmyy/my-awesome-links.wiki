@@ -9,6 +9,7 @@
 * [React Bits](https://github.com/vasanthk/react-bits)
 * [Safer Rendering in React with Higher Order Functions and ComponentDidCatch](https://medium.com/@ephraimpei/safer-rendering-in-react-with-higher-order-functions-and-componentdidcatch-30553d9d9133)
 * [Compose Render Props](https://blog.kentcdodds.com/compose-render-props-46cf491e9d19) 
+* [Compound Components by Dodds](https://www.youtube.com/watch?v=AiJ8tRRH0f8)
 
 # Components
 ## Component Libraries
