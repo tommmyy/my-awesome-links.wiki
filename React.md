@@ -66,6 +66,9 @@
 * [React Multistep](https://github.com/Srdjan/react-multistep)
 * [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
 
+## SSR
+* [SSR React v Angular](https://levelup.gitconnected.com/a-comparison-of-server-side-rendering-in-react-and-angular-applications-fb95285fb716)
+
 # React Async Dependencies
 ## Libraries
 * [Redial](https://github.com/markdalgleish/redial)
