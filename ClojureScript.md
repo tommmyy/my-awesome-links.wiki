@@ -31,6 +31,7 @@
 
 # DEV Stack
 https://github.com/bhauman/lein-figwheel
+https://github.com/candid82/joker - linter
 
 # Notes
 https://medium.com/@roman01la/how-to-create-clojurescript-app-4e38778c4762
