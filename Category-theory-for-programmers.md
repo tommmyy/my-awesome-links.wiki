@@ -1,14 +1,16 @@
 # Category: The Essence of Composition
 
 - Category is a set of Objects and their morphisms (functions, arrows) between those objects.
-- Essence of categories are *compositions* of arrows.
+- The essence of categories is *compositions* of arrows.
 
 ## Properties
-- Associativity: `(f . g) . h === f . (g . h) === f . g . h`
-- Identity: 
-  - `f . ID = f`
-  - `ID . f = f`
+1. Associativity: `(f . g) . h === f . (g . h) === f . g . h`
+2. Identity: 
+  - `f . id = f`
+  - `id . f = f`
 
+Why identity? Why number zero? Romans did not have a concept of _nothing_ in their math. So they were not able to develop algebra (in contrast to Arabs). 
+High-order functions are the algebra in FP. That is what make symbolic manipulation of functions possible.
 
 ## 1. 4. Exercises
 ```js
