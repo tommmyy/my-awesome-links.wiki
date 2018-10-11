@@ -28,3 +28,8 @@ R.o(R.inc, R.identity)(x) === R.inc(x)
 
 // Directed graph is a cateory if there is a path from every node to every node - souvislý graf.
 ```
+
+# Types
+
+- `Set` - category of sets where every object is an set and every arrow is an morphism between sets.
+- _|_ means `bottom` = _non-terminating computation_. It is the hack of computer languages - every set has this _bottom_ values - Boolean = {True, False, _|_}. `Undefined` in JS.
