@@ -12,6 +12,10 @@
 Why identity? Why number zero? Romans did not have a concept of _nothing_ in their math. So they were not able to develop algebra (in contrast to Arabs). 
 High-order functions are the algebra in FP. That is what make symbolic manipulation of functions possible.
 
+- Composition - as the people we need to solve both simple and few problems. 
+- Rule 7 +- 2
+
+
 ## 1. 4. Exercises
 ```js
 R.identity
@@ -21,4 +25,6 @@ R.o
 f => g => x => f(g(x))
 
 R.o(R.inc, R.identity)(x) === R.inc(x)
+
+// Directed graph is a cateory if there is a path from every node to every node - souvislý graf.
 ```
