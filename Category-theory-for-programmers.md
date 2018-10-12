@@ -33,3 +33,11 @@ R.o(R.inc, R.identity)(x) === R.inc(x)
 
 - `Set` - category of sets where every object is an set and every arrow is an morphism between sets.
 - ⊥ means `bottom` = _non-terminating computation_. It is the hack of computer languages - every set has this _bottom_ value - `Boolean = {True, False, ⊥}`. `Undefined` in JS.
+
+## Examples of types
+- Empty set 
+  - `Void` in Haskell
+  - `absurd :: Void -> y
+    - function that cannot be called - you cannot call function wíth no value (value that represents nothing is the value) 
+- Singleton set
+  - type that consists only of one value
