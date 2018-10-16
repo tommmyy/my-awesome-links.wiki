@@ -1,6 +1,6 @@
 # General
 * [News in ES2016-18](https://medium.freecodecamp.org/here-are-examples-of-everything-new-in-ecmascript-2016-2017-and-2018-d52fa3b5a70e)
-* [Upcoming changes in JS](https://medium.freecodecamp.org/here-are-three-upcoming-changes-to-javascript-that-youll-love-387bce1bfb0b
+* [Upcoming changes in JS](https://medium.freecodecamp.org/here-are-three-upcoming-changes-to-javascript-that-youll-love-387bce1bfb0b)
 
 # Tutorials
 ## Go Functional
