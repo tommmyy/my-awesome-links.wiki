@@ -12,4 +12,4 @@
 - `.vimrc` 
   - add `let g:tex_flavor = 'latex'`
 - `.zshrc`
-  - add `alias vim="vim --servername VIM`
+  - add `alias vim="vim --servername VIM"`
