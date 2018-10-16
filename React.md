@@ -10,6 +10,7 @@
 * [Safer Rendering in React with Higher Order Functions and ComponentDidCatch](https://medium.com/@ephraimpei/safer-rendering-in-react-with-higher-order-functions-and-componentdidcatch-30553d9d9133)
 * [Compose Render Props](https://blog.kentcdodds.com/compose-render-props-46cf491e9d19) 
 * [Compound Components by Dodds](https://www.youtube.com/watch?v=AiJ8tRRH0f8)
+* [Patterns for Style composition in React](http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/)
 
 # Components
 ## Component Libraries
@@ -25,7 +26,6 @@
 * [primereact](https://github.com/primefaces/primereact)
 * [react-md](https://github.com/mlaursen/react-md) - Sass implementation of the Material-design
 * [zendesk](https://garden.zendesk.com/react-components/) - Based on styled-components
-* 
 
 ## Standalone Components
 ### Rich Editors
@@ -62,7 +62,7 @@
 * [React Styleguide Generator](https://github.com/pocotan001/react-styleguide-generator)
 * [React Styleguidist](https://github.com/sapegin/react-styleguidist)
 * [Storybook](https://github.com/storybooks/storybook)
-* [Docz](https://www.docz.site/]
+* [Docz](https://www.docz.site]
 
 ### Multistep form
 * [React Multistep](https://github.com/Srdjan/react-multistep)
