@@ -77,6 +77,10 @@
 * [Image Placeholders](https://github.com/aFarkas/lazysizes#lqipblurry-image-placeholderblur-up-image-technique)
 * [AlaSQL](https://github.com/agershun/alasql) - SQL queries on JS data data types
 
+## Dom
+
+* [dom-helpers](https://github.com/react-bootstrap/dom-helpers)
+
 ## Formatting
 * [Numeral](http://http://numeraljs.com/) - numbers, currency...
 * [Numbro](http://numbrojs.com/) - fork of Numeral
