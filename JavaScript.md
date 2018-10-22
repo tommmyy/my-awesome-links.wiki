@@ -81,6 +81,18 @@
 
 * [dom-helpers](https://github.com/react-bootstrap/dom-helpers)
 
+## Positioning
+
+* [getBoundingClientRect](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect)
+  - `left`, `top`, `right`, `bottom`, `x`, `y`, `width`
+  - relative to the top-left of the **viewport**
+  - ie 8 does not contain `x`, `y`
+  - `x == left` - if the width is non-negative, otherwise `x = left + width`
+  - `y == top` - if the height is non-negative, otherwise `y = top + height`
+    - [Negative width and height?](https://stackoverflow.com/questions/39561388/how-can-domrect-width-or-height-be-negative)
+    - [DOMRect](https://developer.mozilla.org/en-US/docs/Web/API/DOMRect)
+
+
 ## Formatting
 * [Numeral](http://http://numeraljs.com/) - numbers, currency...
 * [Numbro](http://numbrojs.com/) - fork of Numeral
