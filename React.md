@@ -141,3 +141,4 @@
 * [Calculator](https://github.com/panayi/calculator) - A calculator built with React, Redux and Ramda
 * [React-redux JWT authentification example](https://github.com/joshgeller/react-redux-jwt-auth-example/blob/master/src/routes/index.js)
 * [timkindberg/egghead-recompose](https://github.com/timkindberg/egghead-recompose) - examples from recompose egghead course
+* [dumb-react](https://github.com/bradfrost/dumb-react) - naive starter kit from Brad Frost
