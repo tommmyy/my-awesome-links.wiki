@@ -143,7 +143,9 @@
 * [timkindberg/egghead-recompose](https://github.com/timkindberg/egghead-recompose) - examples from recompose egghead course
 * [dumb-react](https://github.com/bradfrost/dumb-react) - naive starter kit from Brad Frost
 
-# Hooks
+# React Hooks
+
+## References
 
 * [React official tutorial](https://reactjs.org/docs/hooks-intro.html)
 * [RFC](https://github.com/reactjs/rfcs/pull/68)
@@ -178,12 +180,44 @@ const FriendStatus = ({ id }) => {
 * Only call Hooks at the top level. 
 * Only call Hooks from React function components.
 
-_See afformetioned ESLint plugin._
+_See aforementioned ESLint plugin._
 
 ## `useState`
 
 ## `useEffect` 
 
+## Custom hooks
+
+```js
+const useFriendStatus = (id) => {
+  const [isOnline, setIsOnline] = useState(null);
+
+  const handleStatusChange = (status) => {
+    setIsOnline(status.isOnline);
+  }
+
+  useEffect(() => {
+    ChatAPI.subscribeToFriendStatus(id, handleStatusChange);
+
+    return () => {
+      ChatAPI.unsubscribeFromFriendStatus(id, handleStatusChange);
+    };
+  });
+
+  return isOnline;
+}
+
+const FriendStatus = ({ id }) => {
+  const isOnline = useFriendStatus(id);
+
+  if (isOnline === null) {
+    return 'Loading...';
+  }
+  return isOnline ? 'Online' : 'Offline';
+}
+```
+
+* The name of function start with `use`, e. g. `useRedux`.
 
 
 
