@@ -182,7 +182,31 @@ const FriendStatus = ({ id }) => {
 
 _See aforementioned ESLint plugin._
 
+### So...
+* They can't be used within class components
+
 ## `useState`
+
+### Example
+
+```js
+const Balloon = ({ initialSize, powerOfBlow }) => {
+  const [size, setSize] = useState(initialSize);
+  
+  const onBlow = () => setSize(size + powerOfBlow)
+
+  return <div onClick={onBlow}>Size of the balloon: {size}</div>;
+}
+```
+
+### Syntax
+```
+  @param {any} Initial state value
+  @returns Pair 
+    - fst {any} Value of state
+    - snd {function} callback to set new value of state
+```
+* Type of the state can be anything unlike state within `class` components (in that case object must be used).
 
 ## `useEffect` 
 
@@ -220,6 +244,9 @@ const FriendStatus = ({ id }) => {
 * The name of function start with `use`, e. g. `useRedux`.
 
 ## React-redux
+
+* Use `React.useReducer` for local state
+* Use `ReactRedux.useRedux` for global state 
 
 ```js
 import * as actions from './actions'
