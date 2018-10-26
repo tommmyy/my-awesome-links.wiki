@@ -184,6 +184,7 @@ _See aforementioned ESLint plugin._
 
 ### So...
 * They can't be used within class components
+* They can't be used withing `for`, `if`, ...
 
 ## `useState`
 
@@ -206,9 +207,36 @@ const Balloon = ({ initialSize, powerOfBlow }) => {
     - fst {any} Value of state
     - snd {function} callback to set new value of state
 ```
+### Notes
+
 * Type of the state can be anything unlike state within `class` components (in that case object must be used).
+* It is encouraged to use multiple `useState` within a `function` component, instead of using one single state object as is in `class` components
+  * possible minification
 
 ## `useEffect` 
+
+### Example
+
+```js
+useEffect(() => {
+  document.title = `You clicked ${count} times`;
+
+  return () => {
+     document.title = 'You have never clicked!';
+  }
+});
+```
+
+### Syntax
+
+```
+@param {Function} Function that is called when component performs DOM changes.
+@returns {Function} Function that is called before component is unmount.
+```
+
+### Notes
+
+* For side effects :) DOM, logs, fetching APIs... 
 
 ## Custom hooks
 
