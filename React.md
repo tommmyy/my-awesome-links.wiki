@@ -230,13 +230,33 @@ useEffect(() => {
 ### Syntax
 
 ```
-@param {Function} Function that is called when component performs DOM changes.
-@returns {Function} Function that is called before component is unmount.
+@param {Function} effect Function that is called when component performs DOM changes.
+@param {Array} shouldApply Array of values that should be checked for changes before applying an effect. If values between renders do not change, the effect is not applied again.
+
+@returns {Function} Cleanup function that is called before a component is unmounted and before new render.
 ```
 
 ### Notes
 
 * For side effects :) DOM, logs, fetching APIs... 
+* It is called after every render - even the **first one**.
+* Unlike class lifecycle methods the `useEffect` do not block the browser.
+* For blocking effects there is `useLayoutEffect`.
+
+### `shouldUpdate`?
+
+```js
+useEffect(() => {
+    ChatAPI.subscribeToFriendStatus(props.id, handleStatusChange);
+
+    return () => {
+      ChatAPI.unsubscribeFromFriendStatus(props.id, handleStatusChange);
+    };
+  }, [props.id]);
+```
+
+* For checking the `shouldApply` parameter the shallow compare is used.
+* Use `[]` if you need to use effect just for `didMount` and `willUnmount` phases. **It is discouraged.**
 
 ## Custom hooks
 
@@ -270,6 +290,48 @@ const FriendStatus = ({ id }) => {
 ```
 
 * The name of function start with `use`, e. g. `useRedux`.
+* Two components that use same hooks does not share the same state.
+* Use cases: form handling, animation, declarative subscriptions, timers, ...
+
+## Other hooks
+
+### `useCallback`
+
+```js
+const memoizedCallback = useCallback(
+  () => {
+    doSomething(a, b);
+  },
+  [a, b],
+);
+```
+* Bye, bye [withHandlers](https://github.com/acdlite/recompose/blob/master/docs/API.md#withhandlers) 😝
+
+### `useReducer`
+
+```js
+const reducer = (state, action) => {
+  switch (action.type) {
+    case 'reset':
+      return {count: action.payload};
+    case 'increment':
+      return {count: state.count + 1};
+    case 'decrement':
+      return {count: state.count - 1};
+  }
+}
+
+const [state, dispatch] = useReducer(
+  reducer,
+  initialState,
+  { type: 'reset', payload: initialCount },
+);
+```
+
+### `useRef` && `useImperativeMethods`
+
+* Another way to use refs...
+
 
 ## React-redux
 
@@ -293,5 +355,3 @@ const Counter = () => {
 ```
 
 * [Issue for hooks](https://github.com/reduxjs/react-redux/issues/1063)
-
-
