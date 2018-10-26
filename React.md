@@ -219,6 +219,24 @@ const FriendStatus = ({ id }) => {
 
 * The name of function start with `use`, e. g. `useRedux`.
 
+## React-redux
 
+```js
+import * as actions from './actions'
+
+const Counter = () => {
+  const [count, {increment, decrement}] = useRedux(state => state.count, actions);
+  
+  return (
+    <Fragment>
+      Count: {count}
+      <button onClick={() => increment()}>+</button>
+      <button onClick={() => decrement()}>-</button>
+    </Fragment>
+  );
+}
+```
+
+* [Issue for hooks](https://github.com/reduxjs/react-redux/issues/1063)
 
 
