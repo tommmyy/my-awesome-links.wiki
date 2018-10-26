@@ -142,3 +142,49 @@
 * [React-redux JWT authentification example](https://github.com/joshgeller/react-redux-jwt-auth-example/blob/master/src/routes/index.js)
 * [timkindberg/egghead-recompose](https://github.com/timkindberg/egghead-recompose) - examples from recompose egghead course
 * [dumb-react](https://github.com/bradfrost/dumb-react) - naive starter kit from Brad Frost
+
+# Hooks
+
+* [React official tutorial](https://reactjs.org/docs/hooks-intro.html)
+* [RFC](https://github.com/reactjs/rfcs/pull/68)
+* [ESLint plugin](https://www.npmjs.com/package/eslint-plugin-react-hooks)
+
+## Basic example
+
+```js
+const FriendStatus = ({ id }) => {
+  const [isOnline, setIsOnline] = useState(null);
+
+  const handleStatusChange = (status) => {
+    setIsOnline(status.isOnline);
+  }
+
+  useEffect(() => {
+    ChatAPI.subscribeToFriendStatus(id, handleStatusChange);
+
+    return () => {
+      ChatAPI.unsubscribeFromFriendStatus(id, handleStatusChange);
+    };
+  });
+
+  if (isOnline === null) {
+    return 'Loading...';
+  }
+  return isOnline ? 'Online' : 'Offline';
+}
+```
+
+## Basic rules
+* Only call Hooks at the top level. 
+* Only call Hooks from React function components.
+
+_See afformetioned ESLint plugin._
+
+## `useState`
+
+## `useEffect` 
+
+
+
+
+
