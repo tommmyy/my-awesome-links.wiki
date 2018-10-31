@@ -30,6 +30,7 @@
 * [colbycheeze/dotfiles](https://github.com/colbycheeze/dotfiles) - colbycheeze's dotfiles 
 * [Github does dotfiles](http://dotfiles.github.io/) - Milions of dotfiles
 * [Managing dotfiles with stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+* [OndrejKopal/vimrc](https://github.com/OndrejKopal/vimrc)
 
 ## Plugins
 
