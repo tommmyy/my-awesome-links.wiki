@@ -5,7 +5,7 @@
 
 # Advanced
 * [You don't need more than one cursor in VIM](https://medium.com/@schtoeffel/you-don-t-need-more-than-one-cursor-in-vim-2c44117d51db)
-* (Multiple cursors at a desired location?)[https://vi.stackexchange.com/questions/4307/multiple-cursors-at-desired-location?newreg=8c8352b851d84b45b2f5ab9e17234692#answer-4312] - the Great answer that sums up how `.`, macros and visual blocks can be used instead of "multiple cursors" approach
+* [Multiple cursors at a desired location\?](https://vi.stackexchange.com/questions/4307/multiple-cursors-at-desired-location?newreg=8c8352b851d84b45b2f5ab9e17234692#answer-4312) - the Great answer that sums up how `.`, macros and visual blocks can be used instead of "multiple cursors" approach
 
 # Screencasts
 
