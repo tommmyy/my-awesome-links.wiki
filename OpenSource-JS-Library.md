@@ -118,3 +118,12 @@ https://stackoverflow.com/questions/3973034/export-a-stash-to-another-computer
 git rebase -i --root
 git push --force
 ```
+
+## Ignoring files in local clone
+
+```sh
+echo tags >> .git/info/exclude
+```
+
+add folder `tags` into exclude
+
