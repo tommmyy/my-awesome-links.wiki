@@ -30,3 +30,4 @@
 * [SKI calculus](https://goo.gl/MNtxXc)
 * [What is a Monad? - Computerphile](https://www.youtube.com/watch?v=t1e8gqXLbsU) Explanation of Monads
 * [How to MOck a Mocking Bird?](http://www.enthusiasticallyconfused.com/Mathematics/Riddles%20%26%20Puzzles/Raymond%20Smullyan/To%20Mock%20a%20Mocking%20Bird%20-%20Smullyan.pdf) - E-book about Combinatory logic 
+* [Introduction to HAMT](https://idea.popcount.org/2012-07-25-introduction-to-hamt/) - #Data-structure-theory
