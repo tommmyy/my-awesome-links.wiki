@@ -127,3 +127,5 @@ echo tags >> .git/info/exclude
 
 add folder `tags` into exclude
 
+## Submodules
+https://gist.github.com/gitaarik/8735255
