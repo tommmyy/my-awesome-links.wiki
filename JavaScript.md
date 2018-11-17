@@ -22,6 +22,9 @@
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
 
+## Crocks
+* [Crocks](https://evilsoft.github.io/crocks/)
+
 ## Immutable.js 
 * [Missing manual for Immutable.js](http://untangled.io/the-missing-immutable-js-manual/)
 
