@@ -27,3 +27,4 @@ brew tap caskroom/versions
 
 # Shortcuts
 `cmd+^` - visual focus on the cursor
+`Cmd+Ctrl+Shift+4` - to copy part of your screen right to your clipboard
