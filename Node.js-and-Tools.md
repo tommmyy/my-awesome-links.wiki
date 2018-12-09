@@ -6,6 +6,14 @@
 # NPM
 * [Verdaccio](https://github.com/verdaccio/verdaccio) Private NPM registry
 
+## Commands
+
+### List config
+
+```sh
+npm config ls -l
+```
+
 # Webpack
 
 * [Webpack Chain](https://www.npmjs.com/package/webpack-chain)
