@@ -51,6 +51,7 @@
 * [React Pickaday Component](https://github.com/voronianski/react-pikaday-component) Lightweight Datepicker
 * [React Linkkify](https://www.npmjs.com/package/react-linkify) React component to parse links (urls, emails, etc.) in text into clickable links
 * [React Demos](https://github.com/ruanyf/react-demos)
+* [React ART](https://github.com/facebook/react/tree/master/packages/react-art) - React SVG renderer
 
 ## Styled components
 * [styles-system](http://jxnblk.com/styled-system) Design system utilities for styled-components
