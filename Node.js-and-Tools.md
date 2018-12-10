@@ -14,6 +14,12 @@
 npm config ls -l
 ```
 
+### Install React with a few strokes
+
+```
+yarn add react{-dom}
+```
+
 # Webpack
 
 * [Webpack Chain](https://www.npmjs.com/package/webpack-chain)
