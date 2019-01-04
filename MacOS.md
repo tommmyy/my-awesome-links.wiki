@@ -34,6 +34,8 @@ brew tap caskroom/versions
 
 ## Find
 
+* [Exclude or ignore files](https://www.cyberciti.biz/faq/find-command-exclude-ignore-files/) - great explanation
+
 ### Find files with *.json or *.js postfix (case insensitive)
 
 ```sh
