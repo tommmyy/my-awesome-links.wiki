@@ -28,3 +28,6 @@ brew tap caskroom/versions
 # Shortcuts
 `cmd+^` - visual focus on the cursor
 `Cmd+Ctrl+Shift+4` - to copy part of your screen right to your clipboard
+
+# Shell
+* [How can I replace a string in a file(s)?](https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files)
