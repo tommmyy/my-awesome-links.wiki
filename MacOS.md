@@ -41,5 +41,9 @@ brew tap caskroom/versions
 ```sh
 find . -type f \( -iname "*.json" -or -iname "*.js" \)
 ```
- 
+ ### Ignore node_modules dir
+
+```sh
+find . -type f \( -iname "*.json" -or -iname "*.js" \) '!'  -path "**/node_modules/**" 
+```
 
