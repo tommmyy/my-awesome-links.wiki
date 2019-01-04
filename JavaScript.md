@@ -101,3 +101,6 @@
 * [Numbro](http://numbrojs.com/) - fork of Numeral
 * [HUMPs](https://github.com/domchristie/humps) - camalize/decamelize
 * [cuid](https://github.com/ericelliott/cuid) - Generate random string
+
+# Node
+* [pm2](https://pm2.io/) - Node process manager
