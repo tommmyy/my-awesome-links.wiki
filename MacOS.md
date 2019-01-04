@@ -31,3 +31,13 @@ brew tap caskroom/versions
 
 # Shell
 * [How can I replace a string in a file(s)?](https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files)
+
+## Find
+
+### Find files with *.json or *.js postfix (case insensitive)
+
+```sh
+find . -type f \( -iname "*.json" -or -iname "*.js" \)
+```
+ 
+
