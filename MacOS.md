@@ -31,6 +31,7 @@ brew tap caskroom/versions
 
 # Shell
 * [How can I replace a string in a file(s)?](https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files)
+  - warning on MacOS in `sed` command use `-i '' -e` instead of plain `-i`
 
 ## Find
 
@@ -47,3 +48,8 @@ find . -type f \( -iname "*.json" -or -iname "*.js" \)
 find . -type f \( -iname "*.json" -or -iname "*.js" \) '!'  -path "**/node_modules/**" 
 ```
 
+## Find and replace with Sed
+
+```sh
+ find . -type f \( -iname "package.json" -or -iname "*.js" \) '!' -path "**/node_modules/**" -exec sed -i '' -e 's/foo/bar/g' {} +
+```
