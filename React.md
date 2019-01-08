@@ -31,6 +31,7 @@
 ### Rich Editors
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 * [Slate](https://www.slatejs.org/#/hovering-menu) - Bit buggy alternative to Draft with slightly better API
+* [Gutenberg](https://github.com/WordPress/gutenberg) - Wordpress
 
 ### Routing
 * [pegasus-loader](https://github.com/tazsingh/pegasus-loader)
