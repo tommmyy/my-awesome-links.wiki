@@ -153,9 +153,11 @@
 
 # React Hooks
 
-## References
-
 * [React official tutorial](https://reactjs.org/docs/hooks-intro.html)
 * [RFC](https://github.com/reactjs/rfcs/pull/68)
 * [ESLint plugin](https://www.npmjs.com/package/eslint-plugin-react-hooks)
 * [React-redux - Issue for hooks](https://github.com/reduxjs/react-redux/issues/1063)
+
+# Gatsby
+
+* [gatsby-starter-egghead-blog](https://github.com/eggheadio/gatsby-starter-egghead-blog) - blog/mdx
