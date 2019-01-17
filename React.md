@@ -67,6 +67,9 @@
 * [Storybook](https://github.com/storybooks/storybook)
 * [Docz](https://www.docz.site]
 
+## Animations
+* [react-spring](https://github.com/react-spring/react-spring)
+
 ### Multistep form
 * [React Multistep](https://github.com/Srdjan/react-multistep)
 * [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
