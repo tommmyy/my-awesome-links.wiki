@@ -59,6 +59,7 @@
 * [styles-system](http://jxnblk.com/styled-system) Design system utilities for styled-components
 * [grid-styles](https://github.com/jxnblk/grid-styled) Responsive React grid system built with styled-components
 * [rebass](http://jxnblk.com/rebass/) React UI component library & design system, built with styled-components and styled-system
+* [polished](https://github.com/styled-components/polished) - 
 
 ## Styleguides
 
