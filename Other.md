@@ -37,3 +37,13 @@
 
 # Page analysis
 * [wappalyzer](https://www.wappalyzer.com/) - checks url for used technologies
+
+# Chrome
+
+## DevTools
+
+### Screenshot of an element on a page
+1. alt+cmd+j
+2. Elements > select node
+3. cmd+shift+p
+4. "Capture node screenshot"
