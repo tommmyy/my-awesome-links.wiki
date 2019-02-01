@@ -28,6 +28,12 @@
 * [zendesk](https://garden.zendesk.com/react-components/) - Based on styled-components
 
 ## Standalone Components
+### Forms
+* [redux-form](https://redux-form.com)
+* [formik](https://github.com/jaredpalmer/formik)
+* [validarium](https://github.com/lundegaard/validarium)
+* [superstruct](https://github.com/ianstormtaylor/superstruct)
+
 ### Rich Editors
 * [Draft.js](https://github.com/facebook/draft-js) - Rich text editor
 * [Slate](https://www.slatejs.org/#/hovering-menu) - Bit buggy alternative to Draft with slightly better API
