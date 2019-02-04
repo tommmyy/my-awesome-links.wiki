@@ -41,6 +41,10 @@
 # Page analysis
 * [wappalyzer](https://www.wappalyzer.com/) - checks url for used technologies
 
+# Free reading 
+## Novels
+* [eubarbosa/novels.org](https://github.com/eubarbosa/novels.org) - Classic literature in MD format
+
 # Chrome
 
 ## DevTools
