@@ -22,6 +22,9 @@
 * http://wac.36f4.edgecastcdn.net/0036F4/pub/www.wolframscience.com/nks/nks-ch2.pdf
 * https://www.wolframscience.com/nks/chap-3--the-world-of-simple-programs/
 
+# Graphics
+* https://eprints.soton.ac.uk/257577/1/funcgeo2.pdf - functional geometry - compare with turtle graphics and possible use in L-systems
+
 # Serverless
 * [AppSync](https://aws.amazon.com/appsync)
 * [Firebase](https://firebase.google.com/)
