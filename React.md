@@ -171,6 +171,7 @@
 * [RFC](https://github.com/reactjs/rfcs/pull/68)
 * [ESLint plugin](https://www.npmjs.com/package/eslint-plugin-react-hooks)
 * [React-redux - Issue for hooks](https://github.com/reduxjs/react-redux/issues/1063)
+* [Why you should use `useReducer`](https://matthamlin.me/blog/2019/february/why-you-should-useReducer/)
 
 # Gatsby
 
