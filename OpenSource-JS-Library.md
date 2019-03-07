@@ -131,5 +131,18 @@ echo tags >> .git/info/exclude
 
 add folder `tags` into exclude
 
+## Renaming a branch
+
+If you want to rename a branch while pointed to any branch, do:
+```sh
+git branch -m <oldname> <newname>
+```
+
+If you want to rename the current branch, you can do:
+
+```sh
+git branch -m <newname>
+```
+
 ## Submodules
 https://gist.github.com/gitaarik/8735255
