@@ -176,3 +176,4 @@
 # Gatsby
 
 * [gatsby-starter-egghead-blog](https://github.com/eggheadio/gatsby-starter-egghead-blog) - blog/mdx
+* [tips and tricks](https://www.lekoarts.de/en/blog/tips-and-tricks-for-gatsby?utm_campaign=React%2BNewsletter&utm_medium=web&utm_source=React_Newsletter_152)
