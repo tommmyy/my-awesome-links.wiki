@@ -11,6 +11,7 @@
 * [Compose Render Props](https://blog.kentcdodds.com/compose-render-props-46cf491e9d19) 
 * [Compound Components by Dodds](https://www.youtube.com/watch?v=AiJ8tRRH0f8)
 * [Patterns for Style composition in React](http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/)
+* [The state reducer pattarn with React Hooks](https://kentcdodds.com/blog/the-state-reducer-pattern-with-react-hooks)
 
 # Components
 ## Component Libraries
