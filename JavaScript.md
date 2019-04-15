@@ -18,6 +18,7 @@
 * [Meiosis Architecture](https://github.com/foxdonut/meiosis)
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix/read) - Great book
 * [Lambda Calculus - Fundamentals of Lambda Calculus & Functional Programming in JavaScript](https://www.youtube.com/watch?v=3VQ382QG-y4) - video
+* [Reginald Braithwaite's blog](http://raganwald.com/) - Blog about not obly about JS and FP
 
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
