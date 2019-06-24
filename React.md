@@ -12,8 +12,8 @@
 * [Compound Components by Dodds](https://www.youtube.com/watch?v=AiJ8tRRH0f8)
 * [Patterns for Style composition in React](http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/)
 * [The state reducer pattarn with React Hooks](https://kentcdodds.com/blog/the-state-reducer-pattern-with-react-hooks)
-* [How to optimize your context value]
-https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e2cea21ccd1/content/blog/how-to-optimize-your-context-value/index.md - By Kent C. Dodds
+* [How to optimize your context value](
+https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e2cea21ccd1/content/blog/how-to-optimize-your-context-value/index.md) - By Kent C. Dodds
 
 
 # Components
