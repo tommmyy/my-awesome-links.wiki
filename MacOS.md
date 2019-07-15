@@ -53,3 +53,8 @@ find . -type f \( -iname "*.json" -or -iname "*.js" \) '!'  -path "**/node_modul
 ```sh
  find . -type f \( -iname "package.json" -or -iname "*.js" \) '!' -path "**/node_modules/**" -exec sed -i '' -e 's/foo/bar/g' {} +
 ```
+
+# Ack
+* https://beyondgrep.com - Official site
+* [Why Ack?](https://www.youtube.com/watch?v=sKmyl5D8Da8) - 5 min youtube video
+* https://github.com/mileszs/ack.vim
