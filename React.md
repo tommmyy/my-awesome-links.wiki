@@ -132,6 +132,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [RFC: Reuse complex components implemented in React plus Redux](https://github.com/reactjs/react-redux/issues/278)
 * [React-Redux Provide](https://loggur.github.io/react-redux-provide)
 * [redux-ui](https://github.com/tonyhb/redux-ui) - automatic creation of ui reducers
+* [easy-peasy](https://easy-peasy.now.sh/docs/quick-start.html) - react-redux hooks
 
 # Another architectures
 
