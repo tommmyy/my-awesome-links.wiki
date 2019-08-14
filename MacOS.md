@@ -26,8 +26,12 @@ brew tap caskroom/versions
 * [Tommorow Night Blue](https://github.com/twokul/oh-my-zsh/blob/master/code-themes/Tomorrow%20Night%20Bright.itermcolors)
 
 # Shortcuts
-`cmd+^` - visual focus on the cursor
+`cmd+^` - visual focus on the cursor in iterm
 `Cmd+Ctrl+Shift+4` - to copy part of your screen right to your clipboard
+`Cmd+backspace` - delete everything before cursor on the same line
+`ctrl+k` - delete everything after cursor on the same line
+`ctrl+t` - switch the characters
+`ctrl+cmd+space` - character view - 😀😃😇😇😇😍
 
 # Shell
 * [How can I replace a string in a file(s)?](https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files)
