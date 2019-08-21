@@ -1,3 +1,6 @@
+# Learn languages
+* [https://learnxinyminutes.com/](Learn _x_ in _y_ minutes) - Quick intro to languages 
+
 # Languages 
 * [Elm](http://elm-lang.org/)
 * [Elixir](http://elixir-lang.org/) \ [Erlang](https://www.erlang.org/)
