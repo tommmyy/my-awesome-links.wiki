@@ -109,6 +109,10 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [basic idea](https://www.facebook.com/groups/2003630259862046/permalink/2054053404819731/)
 * [Lin Clark - A Cartoon Intro to Fiber](https://www.youtube.com/watch?v=ZCuYPiUIONs)
 
+# GraphQL
+
+* [Hasura](https://learn.hasura.io/graphql/react-native) - GraphQL open-source tutorials
+
 # Redux
 ## Collections of resources
 * [Redux Ecosystem Links](https://github.com/markerikson/redux-ecosystem-links/)
