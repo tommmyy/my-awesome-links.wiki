@@ -57,7 +57,7 @@
     * [Cycle.js Fundametals](https://egghead.io/courses/cycle-js-fundamentals) - Egghead tutorial
     * [Some problems with React-Redux](http://staltz.com/some-problems-with-react-redux.html) - Comparation with React+Redux
 
-## Component Libraries
+## Vanilla Component Libraries
 * [Riot MUI](http://kysonic.github.io/riot-mui/)
 * [React Component Libraries](https://github.com/tommmyy/my-dev-setup/wiki/React#react-component-libraries)
 * [Tachyons](http://tachyons.io/components/)
