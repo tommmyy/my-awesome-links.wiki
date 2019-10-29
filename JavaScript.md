@@ -76,6 +76,11 @@
 ## Testing
 * [AVA](https://github.com/avajs/ava) - Quick - proprietary syntax
 
+## Cryptography
+- [crypto.js](https://www.npmjs.com/package/crypto-js) - Cryptography standards
+- [HashIDs](https://hashids.org/) - Simple 2-way hashes
+- [murmurHash3.js](https://github.com/karanlyons/murmurHash3.js) - Murmur hashing
+
 ## Other
 * [JS Finite State Machine](https://github.com/jakesgordon/javascript-state-machine)
 * [Connect History API fallback](https://github.com/bripkens/connect-history-api-fallback) - BrowserSync middleware for handling html5 urls
