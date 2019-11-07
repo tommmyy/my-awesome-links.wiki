@@ -21,6 +21,9 @@
 * [Reginald Braithwaite's blog](http://raganwald.com/) - Blog about not obly about JS and FP
 * [Functional programming jargon](https://github.com/hemanth/functional-programming-jargon)
 
+## GraphQL
+* [Designing GraphQL schemas](https://www.youtube.com/watch?v=fBkmlFfwRu0)
+
 ## Ramda
 * [Phylosophy](http://fr.umio.us/the-philosophy-of-ramda/)
 
