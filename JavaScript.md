@@ -64,6 +64,7 @@
 * [Riot MUI](http://kysonic.github.io/riot-mui/)
 * [React Component Libraries](https://github.com/tommmyy/my-dev-setup/wiki/React#react-component-libraries)
 * [Tachyons](http://tachyons.io/components/)
+* [localForage](https://github.com/localForage/localForage) - persist storage solution
 
 ## Go Functional 
 * [Fantasy Land Specification](https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
