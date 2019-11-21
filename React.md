@@ -81,6 +81,9 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 ## Animations
 * [react-spring](https://github.com/react-spring/react-spring)
 
+## Hooks 
+* [@restart](https://github.com/react-restart/hooks) - set of common hooks
+
 ### Multistep form
 * [React Multistep](https://github.com/Srdjan/react-multistep)
 * [React Multi Step Form](https://github.com/tommymarshall/react-multi-step-form)
