@@ -1,17 +1,24 @@
-# Learn languages
-* [Learn _x_ in _y_ minutes](https://learnxinyminutes.com) - Quick intro to languages 
+# Languages
 
-# Languages 
+## Selection of languages
 * [Elm](http://elm-lang.org/)
 * [Elixir](http://elixir-lang.org/) \ [Erlang](https://www.erlang.org/)
 
-## Can be Compile to JavaScript
+### Can be Compile to JavaScript
 * [Elm](http://elm-lang.org/)
 * [PureScript](http://www.purescript.org/)
 * [Haste](http://haste-lang.org/) - Quick Haskell compiler
 * [Idris](http://www.idris-lang.org/) - Haskell-like language with Dependent Types
 
-# Programming challenges
+## Learning a new language
+* [Learn _x_ in _y_ minutes](https://learnxinyminutes.com) - Quick intro to languages 
+
+# Programming
+
+## Typing
+* [Benefits of dynamic typing](http://wiki.c2.com/?BenefitsOfDynamicTyping) - Worth of reading
+
+## Programming challenges
 * [Advent of Code](http://adventofcode.com/2017)
 * [Leetcode](https://leetcode.com/problemset/algorithms/)
 
