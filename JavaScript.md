@@ -91,11 +91,13 @@
 * [Image Placeholders](https://github.com/aFarkas/lazysizes#lqipblurry-image-placeholderblur-up-image-technique)
 * [AlaSQL](https://github.com/agershun/alasql) - SQL queries on JS data data types
 
-## Dom
+## DOM
 
 * [dom-helpers](https://github.com/react-bootstrap/dom-helpers)
+* [mouse-event](https://github.com/mikolalysenko/mouse-event)
+* [mouse-change](https://github.com/mikolalysenko/mouse-change)
 
-## Positioning
+### Positioning
 
 * [getBoundingClientRect](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect)
   - `left`, `top`, `right`, `bottom`, `x`, `y`, `width`
