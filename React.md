@@ -171,6 +171,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [React-redux JWT authentification example](https://github.com/joshgeller/react-redux-jwt-auth-example/blob/master/src/routes/index.js)
 * [timkindberg/egghead-recompose](https://github.com/timkindberg/egghead-recompose) - examples from recompose egghead course
 * [dumb-react](https://github.com/bradfrost/dumb-react) - naive starter kit from Brad Frost
+* [React custom renderer](https://blog.atulr.com/react-custom-renderer-2/) - How to write own React renderer
 
 # State machines
 * [xstate](https://github.com/davidkpiano/xstate) - In fashion lib for automatons
