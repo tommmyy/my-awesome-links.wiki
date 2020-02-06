@@ -20,3 +20,4 @@ List of useful links according to CSS technologies.
 * [BEM vs. CSS-modules](http://jaketrent.com/post/i-love-css-modules)
 * [How to structure HTML form](https://wiki.developer.mozilla.org/en-US/docs/Learn/Forms/How_to_structure_an_HTML_form)
 * [Art direction](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Art_direction)
+* [Google Webfonts helper](https://google-webfonts-helper.herokuapp.com/fonts)
