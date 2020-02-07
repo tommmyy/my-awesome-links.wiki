@@ -50,6 +50,7 @@
 * [Programming Language Foundations in Agda](https://plfa.github.io/) - Philip Wadler
 # SVG
 * [svgbob](https://docs.rs/svgbob/0.4.1/svgbob/) - Text to SVG
+* [The book of secrete knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)
 
 # Page analysis
 * [wappalyzer](https://www.wappalyzer.com/) - checks url for used technologies
