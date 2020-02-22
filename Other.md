@@ -34,6 +34,7 @@
 
 # Graphics
 * https://eprints.soton.ac.uk/257577/1/funcgeo2.pdf - functional geometry - compare with turtle graphics and possible use in L-systems
+* [iquilezles](http://www.iquilezles.org/) - Lots about math, progragmming and shaders
 
 # Serverless
 * [AppSync](https://aws.amazon.com/appsync)
