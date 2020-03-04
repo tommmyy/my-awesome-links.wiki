@@ -49,6 +49,9 @@
 ## Babel
 * [Babel Handbook](https://github.com/thejameskyle/babel-handbook) - How to write babel plugins
 
+# Tools
+* [Bundlephobia](https://bundlephobia.com/) - anylyse your npm library
+
 # Libraries
 ## Application Frameworks/Libraries
 * [Act](https://github.com/act-framework/act) - Functional - Minimalistic - build on top of the Ramda
