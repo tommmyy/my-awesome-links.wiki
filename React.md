@@ -192,4 +192,5 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [tips and tricks](https://www.lekoarts.de/en/blog/tips-and-tricks-for-gatsby?utm_campaign=React%2BNewsletter&utm_medium=web&utm_source=React_Newsletter_152)
 
 # Performance
-* Partial hydratation - [article](https://medium.com/@luke_schmuke/how-we-achieved-the-best-web-performance-with-partial-hydration-20fab9c808d5)| [repo](https://github.com/LukasBombach/next-super-performance/)
+* Partial hydration - [article](https://medium.com/@luke_schmuke/how-we-achieved-the-best-web-performance-with-partial-hydration-20fab9c808d5)| [repo](https://github.com/LukasBombach/next-super-performance/)
+* [Gatsby & Partial hydration](https://www.gatsbyjs.org/blog/2020-01-30-why-gatsby-is-better-with-javascript/#partial-hydration)
