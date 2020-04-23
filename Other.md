@@ -60,6 +60,9 @@
 ## Novels
 * [eubarbosa/novels.org](https://github.com/eubarbosa/novels.org) - Classic literature in MD format
 
+# ANN
+- [Applied ANN](https://towardsdatascience.com/applied-deep-learning-part-1-artificial-neural-networks-d7834f67a4f6)
+
 # Chrome
 
 ## DevTools
