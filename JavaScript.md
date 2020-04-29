@@ -93,6 +93,7 @@
 * [Connect History API fallback](https://github.com/bripkens/connect-history-api-fallback) - BrowserSync middleware for handling html5 urls
 * [Image Placeholders](https://github.com/aFarkas/lazysizes#lqipblurry-image-placeholderblur-up-image-technique)
 * [AlaSQL](https://github.com/agershun/alasql) - SQL queries on JS data data types
+* [syntax-tree](https://github.com/syntax-tree) - specifications and utils in JS for parsing of various document-like languages - HTML (hast), Markdown (mast), ...
 
 ## DOM
 
