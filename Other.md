@@ -22,6 +22,9 @@
 * [Advent of Code](http://adventofcode.com/2017)
 * [Leetcode](https://leetcode.com/problemset/algorithms/)
 
+# Obscure programming langugages
+* [Sonic PI](https://sonic-pi.net/) - programming a music
+
 # CMSs
 * [Forestry](https://forestry.io/) - node, through commits, markdown
 
