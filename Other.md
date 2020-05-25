@@ -22,7 +22,7 @@
 * [Advent of Code](http://adventofcode.com/2017)
 * [Leetcode](https://leetcode.com/problemset/algorithms/)
 
-# Obscure programming langugages
+## Obscure programming languages
 * [Sonic PI](https://sonic-pi.net/) - programming a music
 
 # CMSs
