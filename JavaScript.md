@@ -94,6 +94,7 @@
 * [Image Placeholders](https://github.com/aFarkas/lazysizes#lqipblurry-image-placeholderblur-up-image-technique)
 * [AlaSQL](https://github.com/agershun/alasql) - SQL queries on JS data data types
 * [syntax-tree](https://github.com/syntax-tree) - specifications and utils in JS for parsing of various document-like languages - HTML (hast), Markdown (mast), ...
+* [easyXDM](https://github.com/oyvindkinsey/easyXDM) - easy to communicate and expose javascript API's across domain boundaries
 
 ## DOM
 
