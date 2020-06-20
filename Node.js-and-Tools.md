@@ -1,3 +1,7 @@
+# Cli
+* [execa](https://github.com/sindresorhus/execa) - This package improves child_process methods.
+* [listr](https://github.com/SamVerschueren/listr) - nice for building an cli app. run parralel tasks
+
 # Servers
 * [Marble](https://github.com/marblejs/marble) - reactive express alternative!
 # Monorepo
