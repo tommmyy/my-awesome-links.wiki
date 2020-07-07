@@ -45,6 +45,7 @@
 
 ## Async/Generators
 * [CO Demo](https://github.com/fedor/co_demo/) - Good comparison of async handling with generators. async/await is missing
+* [js-coroutines](https://github.com/miketalbot/js-coroutines)
 
 ## Babel
 * [Babel Handbook](https://github.com/thejameskyle/babel-handbook) - How to write babel plugins
