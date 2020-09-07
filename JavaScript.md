@@ -76,6 +76,7 @@
 * [Ramda](http://ramdajs.com/) - JS functional library - auto curried, function first approach
 * [partial.lenses](https://github.com/calmm-js/partial.lenses) - Ramda compatible Optics!
 * [Shades](https://github.com/jamesmcnamara/shades) - Template based Optics
+* [Daggy](https://github.com/fantasyland/daggy) - Library for creating tagged constructors a.k.a. "disjoint union types" or "sum types".
 
 ## Async/Generators
 * [Promise.coroutine](http://bluebirdjs.com/docs/api/promise.coroutine.html)
