@@ -66,6 +66,8 @@
 # ANN
 - [Applied ANN](https://towardsdatascience.com/applied-deep-learning-part-1-artificial-neural-networks-d7834f67a4f6)
 
+# Diagrams
+- [yEd](https://www.yworks.com/yed-live/)
 # Chrome
 
 ## DevTools
