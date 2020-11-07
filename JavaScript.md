@@ -116,11 +116,13 @@
     - [DOMRect](https://developer.mozilla.org/en-US/docs/Web/API/DOMRect)
 
 
-## Formatting
+## Formatting & validation
 * [Numeral](http://http://numeraljs.com/) - numbers, currency...
 * [Numbro](http://numbrojs.com/) - fork of Numeral
 * [HUMPs](https://github.com/domchristie/humps) - camalize/decamelize
 * [cuid](https://github.com/ericelliott/cuid) - Generate random string
+* [joi](https://joi.dev/) - schema validator - chain API
+* [validarium](https://validarium.js.org) - functional API
 
 # Node
 * [pm2](https://pm2.io/) - Node process manager
