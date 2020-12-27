@@ -1,0 +1,2 @@
+- https://thenextweb.com/insider/2016/03/03/why-this-300-ergonomic-keyboard-might-actually-be-worth-the-money/
+- http://xahlee.info/kbd/best_way_to_insert_brackets.html
