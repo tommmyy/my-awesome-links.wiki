@@ -15,6 +15,8 @@
 
 # Programming
 
+## [Awesome algorithms](https://github.com/tayllan/awesome-algorithms)
+
 ## Typing
 * [Benefits of dynamic typing](http://wiki.c2.com/?BenefitsOfDynamicTyping) - Worth of reading
 
