@@ -43,6 +43,7 @@
 
 ## Other
 * [How to Manage Opensource on Github](https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-creating-the-library-and-adding-dependencies?series=how-to-write-an-open-source-javascript-library)
+* [microjs](http://microjs.com/) - Collection of useful JS libs under 4kb
 
 ## Async/Generators
 * [CO Demo](https://github.com/fedor/co_demo/) - Good comparison of async handling with generators. async/await is missing
