@@ -105,6 +105,7 @@
 * [dom-helpers](https://github.com/react-bootstrap/dom-helpers)
 * [mouse-event](https://github.com/mikolalysenko/mouse-event)
 * [mouse-change](https://github.com/mikolalysenko/mouse-change)
+* [NodeList.js](https://github.com/eorroe/NodeList.js) - micro library to simplify work with DOM
 
 ### Positioning
 
