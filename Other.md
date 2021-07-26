@@ -27,6 +27,9 @@
 ## Obscure programming languages
 * [Sonic PI](https://sonic-pi.net/) - programming a music
 
+## Security 
+
+* [Cross-Site Request Forgery Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
 # CMSs
 * [Forestry](https://forestry.io/) - node, through commits, markdown
 
@@ -79,3 +82,4 @@
 2. Elements > select node
 3. cmd+shift+p
 4. "Capture node screenshot"
+
