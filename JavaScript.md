@@ -69,6 +69,7 @@
 * [Cycle.js](https://cycle.js.org/)
     * [Cycle.js Fundametals](https://egghead.io/courses/cycle-js-fundamentals) - Egghead tutorial
     * [Some problems with React-Redux](http://staltz.com/some-problems-with-react-redux.html) - Comparation with React+Redux
+* [SolidJS](https://www.solidjs.com/) - A efficient JavaScript library for building user interfaces. Future after React?
 
 ## Vanilla Component Libraries
 * [Riot MUI](http://kysonic.github.io/riot-mui/)
