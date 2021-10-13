@@ -31,6 +31,8 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [react-md](https://github.com/mlaursen/react-md) - Sass implementation of the Material-design
 * [zendesk](https://garden.zendesk.com/react-components/) - Based on styled-components
 * [reach-ui](https://reach.tech/) - in TS but good
+* [Mantine](https://github.com/mantinedev/mantine) - hooks first approach
+* [Chakra UI](https://github.com/chakra-ui/chakra-ui/)
 
 ## Standalone Components
 ### Forms
