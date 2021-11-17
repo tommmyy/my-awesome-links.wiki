@@ -51,6 +51,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 
 ### Charts
 * [react-highcharts](https://github.com/kirjs/react-highcharts)
+* [graphire](https://github.com/flavioschneider/graphire) - Graphire is a declarative and unopinionated graph visualization library for Reac
 
 ### Formatting Inputs
 * [React Numeric Input](https://github.com/vlad-ignatov/react-numeric-input)
