@@ -73,7 +73,10 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [styles-system](http://jxnblk.com/styled-system) Design system utilities for styled-components
 * [grid-styles](https://github.com/jxnblk/grid-styled) Responsive React grid system built with styled-components
 * [rebass](http://jxnblk.com/rebass/) React UI component library & design system, built with styled-components and styled-system
-* [polished](https://github.com/styled-components/polished) - 
+* [polished](https://github.com/styled-components/polished) 
+
+## Dev stacks
+* [Blitz](https://blitzjs.com/) - Next.js based + some features such as authorization, DB
 
 ## Styleguides
 
