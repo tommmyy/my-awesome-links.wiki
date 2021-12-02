@@ -127,6 +127,9 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 ## Collections of resources
 * [Redux Ecosystem Links](https://github.com/markerikson/redux-ecosystem-links/)
 
+## WASM
+* [Using WebAssembly (created in Rust) for Fast React Components](https://www.joshfinnie.com/blog/using-webassembly-created-in-rust-for-fast-react-components/)
+
 ## Other
 * Getting Started with Redux - [Video](https://egghead.io/courses/getting-started-with-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_redux_course_notes)
 * Building React Applications with Idiomatic Redux - [Video](https://egghead.io/courses/building-react-applications-with-idiomatic-redux) | [Notes](https://github.com/tayiorbeii/egghead.io_idiomatic_redux_course_notes)
