@@ -134,3 +134,8 @@
 
 # Node
 * [pm2](https://pm2.io/) - Node process manager
+
+# Blogs
+* [lukes murray](https://lukesmurray.com/) - JS, Python
+* [KCDodds](https://epicreact.dev/) - React
+* [DAbramov](https://overreacted.io/) - React
