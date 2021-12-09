@@ -3,6 +3,11 @@
 * [Upcoming changes in JS](https://medium.freecodecamp.org/here-are-three-upcoming-changes-to-javascript-that-youll-love-387bce1bfb0b)
 * [33 JavaScript concepts](https://github.com/leonardomso/33-js-concepts) - good reference for code review
 
+# Blogs
+* [lukes murray](https://lukesmurray.com/) - JS, Python
+* [KCDodds](https://epicreact.dev/) - React
+* [DAbramov](https://overreacted.io/) - React
+
 # Tutorials
 ## Go Functional
 * [Practical Intro to Monads in JS](https://tech.evojam.com/2016/02/22/practical-intro-to-monads-in-javascript/) - See author profile for another parts
@@ -134,8 +139,3 @@
 
 # Node
 * [pm2](https://pm2.io/) - Node process manager
-
-# Blogs
-* [lukes murray](https://lukesmurray.com/) - JS, Python
-* [KCDodds](https://epicreact.dev/) - React
-* [DAbramov](https://overreacted.io/) - React
