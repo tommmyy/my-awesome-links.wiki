@@ -36,6 +36,9 @@
 # Fonts
 * https://github.com/be5invis/Iosevka
 
+# Data samples
+* https://github.com/harryho/db-samples - northwind data
+
 # CA
 * http://wac.36f4.edgecastcdn.net/0036F4/pub/www.wolframscience.com/nks/nks-ch2.pdf
 * https://www.wolframscience.com/nks/chap-3--the-world-of-simple-programs/
@@ -44,9 +47,10 @@
 * https://eprints.soton.ac.uk/257577/1/funcgeo2.pdf - functional geometry - compare with turtle graphics and possible use in L-systems
 * [iquilezles](http://www.iquilezles.org/) - Lots about math, progragmming and shaders
 
-# Serverless
+# Serverless and more
 * [AppSync](https://aws.amazon.com/appsync)
 * [Firebase](https://firebase.google.com/)
+* [retool](https://docs.retool.com/) - UI builder for custom data sources, not free but cheap
 
 # Misc
 * [Category theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) - e-book
