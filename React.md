@@ -33,6 +33,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [reach-ui](https://reach.tech/) - in TS but good
 * [Mantine](https://github.com/mantinedev/mantine) - hooks first approach
 * [Chakra UI](https://github.com/chakra-ui/chakra-ui/)
+* [mantine](https://mantine.dev/) - Large `sx` based UI library
 
 ## Standalone Components
 ### Forms
