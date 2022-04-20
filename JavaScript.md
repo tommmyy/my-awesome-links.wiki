@@ -81,6 +81,7 @@
 * [React Component Libraries](https://github.com/tommmyy/my-dev-setup/wiki/React#react-component-libraries)
 * [Tachyons](http://tachyons.io/components/)
 * [localForage](https://github.com/localForage/localForage) - persist storage solution
+* [Lit](https://lit.dev/) - really nice web components based, reactive and fast lib
 
 ## Go Functional 
 * [Fantasy Land Specification](https://github.com/fantasyland/fantasy-land) - Algebraic JavaScript Specification
