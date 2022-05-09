@@ -13,6 +13,8 @@
 ## Learning a new language
 * [Learn _x_ in _y_ minutes](https://learnxinyminutes.com) - Quick intro to languages 
 
+## Other
+* [yew](https://github.com/yewstack/yew) Blazingly fast UI framework - Rust + Wasm
 # Programming
 
 ## [Awesome algorithms](https://github.com/tayllan/awesome-algorithms)
