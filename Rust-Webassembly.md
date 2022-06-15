@@ -1,1 +1,2 @@
-- https://tauri.studio/
+- https://tauri.studio/ - desktop apps with Rust
+- https://betterprogramming.pub/how-i-created-the-focus-app-using-react-and-rust-fd8fd072d1a7 - Focus App demo with Rust and React
