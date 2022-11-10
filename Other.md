@@ -15,9 +15,12 @@
 
 ## Other
 * [yew](https://github.com/yewstack/yew) Blazingly fast UI framework - Rust + Wasm
+
 # Programming
 
 ## [Awesome algorithms](https://github.com/tayllan/awesome-algorithms)
+
+* [tree-lowest-common-ancestor](https://www.baeldung.com/cs/tree-lowest-common-ancestor)
 
 ## Typing
 * [Benefits of dynamic typing](http://wiki.c2.com/?BenefitsOfDynamicTyping) - Worth of reading
