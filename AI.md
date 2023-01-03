@@ -1,2 +1,2 @@
 # Image generation
-- [https://www.midjourney.com/home/?callbackUrl=%2Fapp%2F](midjourney)
+- [midjourney](https://www.midjourney.com/)
