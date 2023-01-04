@@ -170,6 +170,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [Universal React you are Doing it Wrong](http://jamesknelson.com/universal-react-youre-doing-it-wrong/)
 
 # Misc
+* [Goodbye useEffect](https://www.youtube.com/watch?v=bGzanfKVFeU)
 * [React-conf 2015, Ryan Florence](https://www.youtube.com/watch?v=z5e7kWSHWTg&feature=youtu.be&t=15m17s) - Portals
 * [Keo](https://github.com/Wildhoney/Keo) - Functional React
 * [JS.coach](https://js.coach/react) - React Catalog
