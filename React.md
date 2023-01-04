@@ -186,6 +186,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [React custom renderer](https://blog.atulr.com/react-custom-renderer-2/) - How to write own React renderer
 
 # State machines
+* [stately](https://stately.ai/docs/) - with UI
 * [xstate](https://github.com/davidkpiano/xstate) - In fashion lib for automatons
 * [David Khourshid - Infinitely Better UIs with Finite Automata](https://www.youtube.com/watch?v=VU1NKX6Qkxc)
 * [use-machine](https://github.com/carloslfu/use-machine) - React-hook to xstate
