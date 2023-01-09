@@ -142,3 +142,6 @@
 
 # Node
 * [pm2](https://pm2.io/) - Node process manager
+
+# Module federation
+- https://medium.com/swlh/webpack-5-module-federation-a-game-changer-to-javascript-architecture-bcdd30e02669
