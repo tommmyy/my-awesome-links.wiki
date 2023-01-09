@@ -145,3 +145,4 @@
 
 # Module federation
 - https://medium.com/swlh/webpack-5-module-federation-a-game-changer-to-javascript-architecture-bcdd30e02669
+- https://oskari.io/blog/dynamic-remotes-module-federation/
