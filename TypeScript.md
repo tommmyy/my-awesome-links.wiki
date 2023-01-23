@@ -1,1 +1,2 @@
-- [Zod](https://zod.dev/) - validator 
+- [Zod](https://zod.dev/) - validator
+- [tRPC](https://trpc.io/) - API protocol with TS inference
