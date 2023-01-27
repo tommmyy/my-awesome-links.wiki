@@ -198,6 +198,7 @@ https://github.com/kentcdodds/kentcdodds.com/blob/319db97260078ea4c263e75166f05e
 * [ESLint plugin](https://www.npmjs.com/package/eslint-plugin-react-hooks)
 * [React-redux - Issue for hooks](https://github.com/reduxjs/react-redux/issues/1063)
 * [Why you should use `useReducer`](https://matthamlin.me/blog/2019/february/why-you-should-useReducer/)
+* [yoavik](https://yoavik.com/snippets/) - Some guy's collection of hooks
 
 # Gatsby
 
