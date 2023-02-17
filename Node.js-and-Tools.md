@@ -8,6 +8,7 @@
 
 * [Lerna](https://lernajs.io/) 
 * [OAO](https://www.npmjs.com/package/oao) Yarn compatible 
+* [yalc](https://github.com/wclr/yalc) - Manages local links better than yarn link
 
 # NPM
 * [Verdaccio](https://github.com/verdaccio/verdaccio) Private NPM registry
