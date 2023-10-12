@@ -18,9 +18,9 @@
 
 # Programming
 
-## [Awesome algorithms](https://github.com/tayllan/awesome-algorithms)
-
+* [Awesome algorithms](https://github.com/tayllan/awesome-algorithms)
 * [tree-lowest-common-ancestor](https://www.baeldung.com/cs/tree-lowest-common-ancestor)
+* [Arcane algorithm archive](https://www.algorithm-archive.org/)
 
 ## Typing
 * [Benefits of dynamic typing](http://wiki.c2.com/?BenefitsOfDynamicTyping) - Worth of reading
